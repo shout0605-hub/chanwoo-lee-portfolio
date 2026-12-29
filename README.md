@@ -1,0 +1,72 @@
+# CHANWOO LEE — CREATIVE PORTFOLIO
+
+브랜드의 본질을 발견하고, 가치를 경험으로 연결하는 마케터 이찬우의 크리에이티브 포트폴리오입니다.
+
+> IDEAS INTO EXPERIENCES.
+
+## Portfolio Projects
+
+1. **YELLOW BLOOM** — 장성 황룡강 노란꽃축제
+2. **THE SPIRIT OF ARIRANG** — 밀양아리랑 대축제
+3. **BEYOND THE LIGHT** — Video / Motion Graphics
+4. **INTERACTIVE PROMOTION** — Interactive Promotion Website
+5. **THE FIRST DOT** — AI Cinematic Video
+
+## Site Direction
+
+- Hybrid portfolio: one-page homepage with individual project detail pages
+- Responsive layouts for desktop and mobile
+- Editorial, image-led visual presentation
+- Navigation: HOME / PROJECTS / ABOUT / CONTACT
+- Technologies: HTML, CSS, JavaScript
+
+## Planned Structure
+
+The final structure will be confirmed against the latest approved source files before upload.
+
+```text
+/
+├── index.html
+├── .nojekyll
+├── README.md
+├── assets/
+│   ├── images/
+│   ├── videos/
+│   └── fonts/
+├── css/
+├── js/
+└── projects/
+    ├── yellow-bloom/
+    ├── spirit-of-arirang/
+    ├── beyond-the-light/
+    ├── interactive-promotion/
+    └── the-first-dot/
+```
+
+## Deployment
+
+The intended free hosting destination is GitHub Pages.
+
+- Repository: https://github.com/shout0605-hub/chanwoo-lee-portfolio
+- Planned URL: https://shout0605-hub.github.io/chanwoo-lee-portfolio/
+- Deployment source: `main` branch, repository root (`/(root)`)
+
+GitHub Pages will be enabled after the final website source, including the root `index.html`, has been uploaded and checked.
+
+## Content Notes
+
+- The portfolio uses **BEYOND THE LIGHT** in place of the excluded Ilumiel cosmetics advertisement.
+- Interactive exhibition dates, venue, prices, and ticket flow are concept/demo content, not real reservations or payments.
+- Festival character applications and promotional mockups are concept designs unless explicitly identified otherwise.
+- Project media and source files will be added from the user's latest approved source package.
+
+## Status
+
+- [x] Repository created
+- [x] Portfolio project outline documented
+- [ ] Latest approved website source received
+- [ ] Source structure and media paths verified
+- [ ] Final website files uploaded
+- [ ] Desktop/mobile and asset loading checks
+- [ ] GitHub Pages enabled
+- [ ] Final ZIP package prepared
