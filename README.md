@@ -44,7 +44,7 @@ The intended free hosting destination is GitHub Pages.
 - Planned URL: https://shout0605-hub.github.io/chanwoo-lee-portfolio/
 - Deployment source: `main` branch, repository root (`/(root)`)
 
-GitHub Pages is the intended free deployment target. Its live status has not yet been verified.
+GitHub Pages is the intended free deployment target. A workflow-based deployment pipeline is committed, but the first deployment has not yet run; repository Pages settings and deployment permissions may still need activation.
 
 ## Content Notes
 
@@ -65,7 +65,8 @@ GitHub Pages is the intended free deployment target. Its live status has not yet
 - [x] Project 05 eight-scene storyboard and visual direction added
 - [ ] Approved original project images and videos integrated across all projects
 - [ ] Desktop/mobile browser and accessibility checks
-- [ ] GitHub Pages deployment enabled and verified
+- [x] GitHub Actions workflow for GitHub Pages deployment added (`.github/workflows/pages.yml`)
+- [ ] GitHub Pages deployment enabled and first workflow run verified
 - [ ] Final ZIP package prepared
 
 ## Asset Verification — Milyang / 나를 짓는중 / Project 04
