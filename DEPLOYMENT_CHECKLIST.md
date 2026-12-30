@@ -11,11 +11,11 @@ This checklist is preparation only. Do not publish the site until the latest app
 - [ ] Preserve the source package as the baseline; make changes only where required and agreed.
 
 ## 2. Project content and order
-- [ ] 01 — YELLOW BLOOM: festival poster is the primary visual; character and promotional applications are supporting material.
-- [ ] 02 — THE SPIRIT OF ARIRANG: use the confirmed final poster artwork; keep the sign text “嶺南樓” intact.
-- [ ] 03 — BEYOND THE LIGHT: use the approved video project; preserve its vertical 9:16 presentation.
-- [ ] 04 — INTERACTIVE PROMOTION: present the exhibition website as an interaction demo; clearly label concept dates, venue, prices, and booking flow.
-- [ ] 05 — 나를 짓는중: show only the storyboard and scene assets that actually exist; do not imply missing scene stills are complete.
+- [ ] 01 — 장성 황룡강 노란꽃축제: poster is the primary visual; 황룡이 and YELLOW BLOOM are supporting materials. The YELLOW BLOOM source code is verified, but its four individual image assets are not yet confirmed.
+- [ ] 02 — 밀양아리랑 대축제: use only the user's approved 시안1 final; preserve “嶺南樓”. A submission-labelled WEBP candidate exists, but is not confirmed as the approved final and is not in the stated JPG/PNG submission format.
+- [ ] 03 — BEYOND THE LIGHT: use the approved video project; preserve its vertical 9:16 presentation where appropriate.
+- [ ] 04 — 인터랙티브 프로모션 웹사이트: present the exhibition website as an interaction demo; clearly label concept dates, venue, prices, and booking flow. Independent project source and matching original images are not yet confirmed.
+- [ ] 05 — 나를 짓는중: show only the storyboard and scene assets that actually exist; do not imply the standalone protagonist reference and eight independent scene stills are complete.
 - [ ] Exclude the Ilumiel cosmetics advertisement.
 
 ## 3. Visual and responsive QA
@@ -45,3 +45,14 @@ This checklist is preparation only. Do not publish the site until the latest app
 - Live URL: https://shout0605-hub.github.io/chanwoo-lee-portfolio/
 - ZIP filename: CHANWOO_LEE_CREATIVE_PORTFOLIO_FINAL.zip
 - Deployment status: pending final approved source and verification.
+
+
+## 7. Repository root verification — 2026-12-30
+
+The public repository root was re-read through GitHub Contents API. It currently contains documentation files and `.nojekyll`, but no `index.html`, stylesheet, JavaScript entry point, or production media directories.
+
+Therefore:
+- GitHub Pages deployment is blocked at source intake, not merely awaiting a Pages setting.
+- Do not enable or announce a live portfolio deployment until the real approved homepage source and its dependencies are present.
+- The intended URL above is a target URL only; it is not evidence that a live site currently exists.
+- Do not package the documentation-only repository as the portfolio source ZIP.
