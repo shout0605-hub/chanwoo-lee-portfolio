@@ -1,4 +1,4 @@
-# MILEAGE / THE FIRST DOT / PROJECT 04 ASSET VERIFICATION
+# MILEAGE / 나를 짓는중 / PROJECT 04 ASSET VERIFICATION
 
 Checked: 2026-12-30
 Scope: confirm the latest located visual assets without promoting unapproved candidates to final portfolio media.
@@ -18,7 +18,7 @@ However, this file is **not confirmed as the approved final “시안1 최종”
 
 Required final asset: the user-approved 시안1 after the agreed correction checklist, exported vertical 4:5 with long side at least 2,000 px, JPG/PNG within 10 MB.
 
-## 2. THE FIRST DOT
+## 2. 나를 짓는중
 
 Located and visually inspected:
 - `어둠에서 시작된 세계의 설계도.png` — a single storyboard overview board.
@@ -46,7 +46,7 @@ No independent Project 04 source bundle has been conclusively identified in the 
 ## 4. Current integration decisions
 
 - Milyang: candidate found, final approval unresolved.
-- THE FIRST DOT: complete 8-scene storyboard overview found; separate stills and mapping unresolved.
+- 나를 짓는중: complete 8-scene storyboard overview found; separate stills and mapping unresolved.
 - Project 04: independent source unresolved.
 - YELLOW BLOOM: its HTML/CSS/JS pairing was statically checked in `YELLOW_BLOOM_SOURCE_VERIFICATION.md`; four individual image assets remain missing.
 
@@ -69,7 +69,7 @@ Decision: none of these newly inspected files is promoted to the final approved 
 A second Library/Conversation search using the exact phrases “인터랙티브 프로모션”, “미디어아트 전시 공간”, “프로젝트 04”, and “interactive media art exhibition website source” returned no independent Project 04 source bundle or clearly matching original image set. The only HTML with a matching media-art exhibition structure remains the BEYOND THE LIGHT source already assigned to Project 03. This reinforces the separation decision; it does not prove that the Project 04 files do not exist elsewhere in the Library.
 
 
-## 7. THE FIRST DOT — scene-by-scene storyboard verification (2026-12-30)
+## 7. 나를 짓는중 — scene-by-scene storyboard verification (2026-12-30)
 
 The composite storyboard was reopened at full image size and its eight panel contents were checked. The confirmed sequence is:
 
@@ -100,3 +100,8 @@ The composite storyboard was reopened at full image size and its eight panel con
 - The 7 S-series stills remain unmapped to scene IDs until the actual files are visually compared and matched.
 
 This is a storyboard/asset audit update only; no media binaries were copied into the website repository and no release ZIP was generated.
+
+
+## 8. Project title correction — 2026-12-30
+
+The user has clarified that the official project title is **“나를 짓는중”**. The previous working label “THE FIRST DOT” is not the project title and must not appear as the portfolio-facing title. Use “나를 짓는중” in the website, project cards, case-study headings, asset labels and future documentation. Existing filenames or historical references may remain unchanged only where renaming would break file identity or traceability.
