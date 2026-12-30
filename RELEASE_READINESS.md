@@ -68,3 +68,8 @@ Do not label the current repository state as the finished portfolio website and 
 - The newer interactive code is in `Yellow_Bloom_Store_Upgrade.zip`. Merge the newer HTML/CSS/JS with the older archive's `assets/` folder. The merged ZIP itself has not yet been produced.
 - Milyang file with `2400x3000_300ppi` in its name is actually 1638×2048 WebP and has no embedded DPI; composition identity vs approved 시안1 is unconfirmed.
 - Portfolio homepage source and independent Project 04 source remain release blockers.
+
+
+## Official project title correction — 2026-12-30
+
+The AI cinematic video project's official title is **나를 짓는중**. Use this title in the portfolio, project cards, detail page, and asset labels. Existing storyboard and media verification notes remain valid; this naming correction does not clear any media or release blockers.
