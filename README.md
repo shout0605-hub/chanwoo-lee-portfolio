@@ -93,3 +93,15 @@ Cross-project media paths, duplicate source checks, Library asset status, and un
 ## YELLOW BLOOM Verified Source Bundle Map
 
 - [YELLOW_BLOOM_VERIFIED_SOURCE_BUNDLE_MAP.md](./YELLOW_BLOOM_VERIFIED_SOURCE_BUNDLE_MAP.md) — 최신 인터랙션 코드 ZIP과 이미지 자산 ZIP을 해시로 대조한 통합 방법, 밀양 최종 파일 메타데이터 검증.
+
+
+## BEYOND THE LIGHT Media Integration
+
+Project 03 now displays verified source media from the preserved `shout0605-hub/1202` repository:
+
+- 9 visual archive images, with responsive WebP sources and JPG fallbacks.
+- 2 MP4 campaign films: `conv.mp4` and `exp.mp4`, using native video controls.
+- The homepage Project 03 card uses the original `g7.webp` visual.
+- The detail page links back to the original source repository.
+
+The original 1202 repository has not been modified or duplicated. Media is referenced from its raw GitHub URLs. This keeps the portfolio repository lighter, but a fully self-contained offline ZIP will still need the approved media files copied into its package and path-tested. Video labels and durations are taken from source-code metadata; playback duration has not been independently measured.
