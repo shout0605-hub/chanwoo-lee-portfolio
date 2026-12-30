@@ -91,3 +91,7 @@ Cross-project media paths, duplicate source checks, Library asset status, and un
 ## YELLOW BLOOM Media Asset Gap Review
 
 - [YELLOW_BLOOM_MEDIA_ASSET_GAP_REVIEW.md](./YELLOW_BLOOM_MEDIA_ASSET_GAP_REVIEW.md) — 웹사이트 이미지 4개 원본과 포트폴리오 보드 구분 및 통합 조건.
+
+## Source Candidate Disambiguation
+
+- [SOURCE_CANDIDATE_DISAMBIGUATION.md](./SOURCE_CANDIDATE_DISAMBIGUATION.md) — 이름이 비슷한 HTML 원본을 실제 내용으로 대조해 프로젝트별 오배치를 방지.
