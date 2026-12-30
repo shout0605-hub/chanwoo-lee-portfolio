@@ -82,3 +82,14 @@ A second exact-filename Library search was run for the three named package deliv
 Separately surfaced Jangseong PNGs are presentation boards, poster concepts, character/product boards, or campaign mockups. They are useful portfolio presentation candidates but do not prove receipt of the editable PSD/SVG package or the four original image assets referenced by the product-page code. Existing board previews must not be sliced and relabelled as original assets.
 
 **Decision unchanged:** the package remains manifest-only in the currently searchable Library evidence. Keep the PSD, SVG, high-resolution poster preview, and individual layer PNGs marked **not verified as received**. The 2026 sample date and concept logo cautions in the README remain release blockers until replaced/verified.
+
+
+## 2026-12-30 — Yellow Bloom Case Study Expanded
+
+The project detail page now includes an editorial visual-identity section, the concept color system transcribed from the surfaced character-design sheet, a mascot-design description, and campaign-application categories based on the surfaced boards.
+
+Files visually inspected:
+- `장성 황룡강 노란꽃축제 포스터.png` — a wide poster/brand presentation image. It includes 2026 example dates, an unverified logo treatment, and a visible dark/black artifact at the left edge. It is not used as a final poster asset.
+- `황룡이 노란꽃축제 캐릭터 디자인 시안.png` — a character design board showing four basic views, expression/action poses, color palette, separated component concepts, and dedicated festival typography. It is a consolidated board, not individual transparent character exports.
+
+No binary image was added to the website repository in this pass. The page uses authored CSS motif artwork for its flower graphic and labels the source/approval limits. The palette is described as a concept palette, not official festival CI. Old 2026 event dates and unverified official logo artwork are not presented as current facts.
