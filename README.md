@@ -71,6 +71,10 @@ GitHub Pages will be enabled after the final website source, including the root 
 - [ ] GitHub Pages enabled
 - [ ] Final ZIP package prepared
 
+## Asset Verification — Milyang / THE FIRST DOT / Project 04
+
+- [MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md](./MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md) — 밀양아리랑 최종 후보, THE FIRST DOT 스토리보드, 독립 Project 04 원본 확인 결과.
+
 ## YELLOW BLOOM Interactive Audit
 
 - [YELLOW_BLOOM_INTERACTIVE_AUDIT.md](./YELLOW_BLOOM_INTERACTIVE_AUDIT.md) — 황룡이 제품 상세페이지의 장바구니 시연 소스와 통합 주의사항.
