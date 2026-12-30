@@ -105,3 +105,15 @@ Project 03 now displays verified source media from the preserved `shout0605-hub/
 - The detail page links back to the original source repository.
 
 The original 1202 repository has not been modified or duplicated. Media is referenced from its raw GitHub URLs. This keeps the portfolio repository lighter, but a fully self-contained offline ZIP will still need the approved media files copied into its package and path-tested. Video labels and durations are taken from source-code metadata; playback duration has not been independently measured.
+
+
+## 2026-12-30 — Yellow Bloom Page Content Update
+
+The Yellow Bloom detail page has been expanded with:
+- visual identity / design direction explanation;
+- concept color swatches with HEX values from the surfaced character sheet;
+- Hwangryongi mascot construction and confirmed board contents;
+- campaign applications (poster, banner, pamphlet, character goods);
+- explicit source-status warning.
+
+The standalone poster candidate was inspected and rejected for final display because it contains illustrative 2026 dates, unverified logo artwork, and a visible left-edge artifact. The character sheet is a consolidated design board and is not represented as individual editable exports. The site does not yet include the original raster boards as image files.
