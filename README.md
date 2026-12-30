@@ -7,7 +7,7 @@
 ## Portfolio Projects
 
 1. **YELLOW BLOOM** — 장성 황룡강 노란꽃축제
-2. **THE SPIRIT OF ARIRANG** — 밀양아리랑 대축제
+2. **밀양아리랑 대축제** — Poster Design
 3. **BEYOND THE LIGHT** — Video / Motion Graphics
 4. **INTERACTIVE PROMOTION** — Interactive Promotion Website
 5. **나를 짓는중** — AI Cinematic Video
@@ -20,28 +20,21 @@
 - Navigation: HOME / PROJECTS / ABOUT / CONTACT
 - Technologies: HTML, CSS, JavaScript
 
-## Planned Structure
+## Current Source Structure
 
-The final structure will be confirmed against the latest approved source files before upload.
+The first runnable homepage source has been created in the repository. It is a responsive one-page portfolio foundation with project filtering and detail dialogs.
 
 ```text
 /
 ├── index.html
 ├── .nojekyll
 ├── README.md
-├── assets/
-│   ├── images/
-│   ├── videos/
-│   └── fonts/
-├── css/
-├── js/
-└── projects/
-    ├── yellow-bloom/
-    ├── spirit-of-arirang/
-    ├── beyond-the-light/
-    ├── interactive-promotion/
-    └── nareul-jitneunjung/
+└── assets/
+    ├── css/style.css
+    └── js/main.js
 ```
+
+Project artwork currently uses CSS-generated temporary compositions. Replace these with verified, approved original images and videos before final publication. The project detail dialogs clearly identify outstanding source/media integration.
 
 ## Deployment
 
@@ -64,10 +57,11 @@ GitHub Pages will be enabled after the final website source, including the root 
 
 - [x] Repository created
 - [x] Portfolio project outline documented
-- [ ] Latest approved website source received
-- [ ] Source structure and media paths verified
-- [ ] Final website files uploaded
-- [ ] Desktop/mobile and asset loading checks
+- [x] Initial responsive homepage source created (`index.html`, `assets/css/style.css`, `assets/js/main.js`)
+- [x] Source files re-fetched from GitHub after commit
+- [ ] Approved original project images and videos integrated
+- [ ] Project-specific detail pages and verified source demos integrated
+- [ ] Desktop/mobile browser and accessibility checks
 - [ ] GitHub Pages enabled
 - [ ] Final ZIP package prepared
 
@@ -86,7 +80,7 @@ GitHub Pages will be enabled after the final website source, including the root 
 
 ## Asset Integration Audit
 
-Cross-project media paths, duplicate source checks, Library asset status, and unresolved integration gates are tracked in [MEDIA_INTEGRATION_AUDIT.md](./MEDIA_INTEGRATION_AUDIT.md). The audit confirms BEYOND THE LIGHT source/media paths in `1202`, while the portfolio repository still awaits the approved portfolio source and project media import.
+Cross-project media paths, duplicate source checks, Library asset status, and unresolved integration gates are tracked in [MEDIA_INTEGRATION_AUDIT.md](./MEDIA_INTEGRATION_AUDIT.md). The audit confirms BEYOND THE LIGHT source/media paths in `1202`. The portfolio repository now contains an initial homepage implementation; approved project media and independent source integrations remain pending.
 
 ## YELLOW BLOOM Media Asset Gap Review
 
