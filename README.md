@@ -87,3 +87,7 @@ GitHub Pages will be enabled after the final website source, including the root 
 ## Asset Integration Audit
 
 Cross-project media paths, duplicate source checks, Library asset status, and unresolved integration gates are tracked in [MEDIA_INTEGRATION_AUDIT.md](./MEDIA_INTEGRATION_AUDIT.md). The audit confirms BEYOND THE LIGHT source/media paths in `1202`, while the portfolio repository still awaits the approved portfolio source and project media import.
+
+## YELLOW BLOOM Media Asset Gap Review
+
+- [YELLOW_BLOOM_MEDIA_ASSET_GAP_REVIEW.md](./YELLOW_BLOOM_MEDIA_ASSET_GAP_REVIEW.md) — 웹사이트 이미지 4개 원본과 포트폴리오 보드 구분 및 통합 조건.
