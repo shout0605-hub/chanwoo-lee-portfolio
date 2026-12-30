@@ -71,7 +71,7 @@ GitHub Pages will be enabled after the final website source, including the root 
 - [ ] GitHub Pages enabled
 - [ ] Final ZIP package prepared
 
-## Asset Verification — Milyang / THE FIRST DOT / Project 04
+## Asset Verification — Milyang / 나를 짓는중 / Project 04
 
 - [MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md](./MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md) — 밀양아리랑 최종 후보, 나를 짓는중 스토리보드, 독립 Project 04 원본 확인 결과.
 
