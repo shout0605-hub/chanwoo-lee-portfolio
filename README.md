@@ -44,7 +44,7 @@ The intended free hosting destination is GitHub Pages.
 - Planned URL: https://shout0605-hub.github.io/chanwoo-lee-portfolio/
 - Deployment source: `main` branch, repository root (`/(root)`)
 
-GitHub Pages will be enabled after the final website source, including the root `index.html`, has been uploaded and checked.
+GitHub Pages is the intended free deployment target. Its live status has not yet been verified.
 
 ## Content Notes
 
@@ -80,7 +80,7 @@ GitHub Pages will be enabled after the final website source, including the root 
 
 ## Asset Integration Audit
 
-Cross-project media paths, duplicate source checks, Library asset status, and unresolved integration gates are tracked in [MEDIA_INTEGRATION_AUDIT.md](./MEDIA_INTEGRATION_AUDIT.md). The audit confirms BEYOND THE LIGHT source/media paths in `1202`. The portfolio repository now contains an initial homepage implementation; approved project media and independent source integrations remain pending.
+Cross-project media paths, duplicate source checks, Library asset status, and unresolved integration gates are tracked in [MEDIA_INTEGRATION_AUDIT.md](./MEDIA_INTEGRATION_AUDIT.md). The audit confirms BEYOND THE LIGHT source/media paths in `1202`. The homepage and five project detail pages are connected. Remaining integration work is focused on approved media binaries, final responsive/browser QA, and deployment.
 
 ## YELLOW BLOOM Media Asset Gap Review
 
