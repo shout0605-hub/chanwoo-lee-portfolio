@@ -23,6 +23,19 @@ Two THE FIRST DOT images have been visually reviewed and catalogued:
 
 They are recorded in `MEDIA_ASSET_REGISTER.md`. The binary image files have not yet been copied into this GitHub repository.
 
+
+## Additional source discovery — YELLOW BLOOM
+
+The Library now contains a located YELLOW BLOOM product-detail / cart-demo source set:
+- `index(4).html` (latest located HTML candidate)
+- `style(4).css` / `style(5).css` (candidate CSS versions)
+- `script(1).js` / `script(2).js` (candidate JavaScript versions)
+- Expected image paths: `assets/hero.png`, `assets/details.png`, `assets/lifestyle.png`, `assets/package.png`
+
+The README describes normalized bundle names (`index.html`, `style.css`, `script.js`), while Library search surfaced version-suffixed filenames. Candidate binaries and image assets have not yet been compared/assembled. The cart and order preview are demo-only, with no real payment or order submission.
+
+Portfolio placement is recorded as a supporting interactive product-detail prototype under Project 01 (Jangseong), not as the unresolved independent Project 04. See `YELLOW_BLOOM_INTERACTIVE_AUDIT.md`.
+
 ## Release blockers
 
 - [ ] Obtain the approved latest website source package (ZIP or complete source files).
