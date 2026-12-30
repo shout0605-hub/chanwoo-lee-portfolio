@@ -44,7 +44,7 @@ The intended free hosting destination is GitHub Pages.
 - Planned URL: https://shout0605-hub.github.io/chanwoo-lee-portfolio/
 - Deployment source: `main` branch, repository root (`/(root)`)
 
-GitHub Pages is the intended free deployment target. The workflow is committed and has been triggered, but the first deployment is blocked because GitHub Pages is not enabled for this repository. The workflow token cannot create the Pages site (`Resource not accessible by integration`). One repository-owner action is required before deployment can continue: open **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**, and save. Then rerun the `Deploy portfolio to GitHub Pages` workflow from the Actions tab. The workflow includes an enablement fallback, but the connected integration does not have permission to create the Pages site.
+GitHub Pages is configured to use GitHub Actions. Workflow run #7 (attempt 2) completed successfully: both Build and Deploy jobs passed. Expected public URL: https://shout0605-hub.github.io/chanwoo-lee-portfolio/. The workflow result confirms deployment, but independent browser rendering, direct-route, and media playback checks remain outstanding.
 
 ## Content Notes
 
@@ -66,8 +66,9 @@ GitHub Pages is the intended free deployment target. The workflow is committed a
 - [ ] Approved original project images and videos integrated across all projects
 - [ ] Desktop/mobile browser and accessibility checks
 - [x] GitHub Actions workflow for GitHub Pages deployment added (`.github/workflows/pages.yml`)
-- [ ] User action required: enable Pages via Settings → Pages → Source → GitHub Actions
-- [ ] First successful GitHub Pages deployment and live URL verified
+- [x] User enabled Pages via Settings → Pages → Source → GitHub Actions
+- [x] GitHub Actions Build and Deploy jobs succeeded (run #7, attempt 2)
+- [ ] Public URL independently checked in a browser; responsive and media QA
 - [ ] Final ZIP package prepared
 
 ## Asset Verification — Milyang / 나를 짓는중 / Project 04
@@ -122,3 +123,8 @@ The Yellow Bloom detail page has been expanded with:
 - explicit source-status warning.
 
 The standalone poster candidate was inspected and rejected for final display because it contains illustrative 2026 dates, unverified logo artwork, and a visible left-edge artifact. The character sheet is a consolidated design board and is not represented as individual editable exports. The site does not yet include the original raster boards as image files.
+
+
+## Media Import Next Actions
+
+- [MEDIA_IMPORT_NEXT_ACTIONS.md](./MEDIA_IMPORT_NEXT_ACTIONS.md) — current repository source inventory, exact media import requirements per project, and the safe integration/QA sequence. This supersedes stale audit wording that claimed the repository had no homepage or project pages.
