@@ -67,3 +67,36 @@ Decision: none of these newly inspected files is promoted to the final approved 
 ## 6. Project 04 search refinement
 
 A second Library/Conversation search using the exact phrases “인터랙티브 프로모션”, “미디어아트 전시 공간”, “프로젝트 04”, and “interactive media art exhibition website source” returned no independent Project 04 source bundle or clearly matching original image set. The only HTML with a matching media-art exhibition structure remains the BEYOND THE LIGHT source already assigned to Project 03. This reinforces the separation decision; it does not prove that the Project 04 files do not exist elsewhere in the Library.
+
+
+## 7. THE FIRST DOT — scene-by-scene storyboard verification (2026-12-30)
+
+The composite storyboard was reopened at full image size and its eight panel contents were checked. The confirmed sequence is:
+
+| No. | Time | Scene | Visual requirement |
+|---|---|---|---|
+| 01 | 00:00–00:08 | INTRO | Almost black void; one tiny gold point with a narrow horizontal flare and sparse dust. No protagonist needed in the frame. |
+| 02 | 00:08–00:17 | AWAKENING | Same male protagonist, seen from behind/partial profile in black clothing, reaching toward a suspended gold orb; gold filaments appear. |
+| 03 | 00:17–00:28 | CREATION | Floating pale-stone architecture, towers, bridges and stairs forming through gold geometric construction lines. |
+| 04 | 00:28–00:42 | VISUAL PEAK | Vast golden fantasy panorama of floating islands/cities above clouds; tiny protagonist silhouette establishes scale. |
+| 05 | 00:42–00:51 | CONFLICT | The created architecture fractures and collapses into shards; protagonist silhouette faces the destruction. |
+| 06 | 00:51–01:01 | TURNING POINT | Close-up hand holds a small transparent faceted crystal with golden light inside. |
+| 07 | 01:01–01:12 | CLIMAX | Protagonist silhouette on a rocky summit faces a newly born celestial world with floating cities, rings and a bright gold-white burst. |
+| 08 | 01:12–01:20 | ENDING | Completed world at sunrise; protagonist seen from behind on a rocky foreground, with title/end-card treatment. |
+
+### Separate image candidate checked
+
+- `황금빛 우주 도시를 바라보는 여행자.png` (2,914,978 bytes) was visually opened.
+- It is a wide cinematic 16:9 image with a single male figure seen from behind, a huge golden celestial city, floating architecture and planetary forms.
+- It is compositionally related to the storyboard's VISUAL PEAK / CLIMAX world-building imagery, but it is not an exact match for either panel: it includes a large face sculpture on the left and a different platform/city composition.
+- It is **not confirmed** as the protagonist reference image or as an approved individual scene still. Keep it as a supplementary concept candidate only.
+
+### Asset mapping decision
+
+- Confirmed: one complete composite 8-panel storyboard board.
+- Candidate only: `황금빛 우주 도시를 바라보는 여행자.png`.
+- Still not confirmed: a standalone protagonist reference image and eight individually exported scene stills.
+- Do not use the composite board as eight separate image files; do not claim that the candidate image completes Scene 04 or Scene 07 without approval.
+- The 7 S-series stills remain unmapped to scene IDs until the actual files are visually compared and matched.
+
+This is a storyboard/asset audit update only; no media binaries were copied into the website repository and no release ZIP was generated.
