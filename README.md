@@ -44,7 +44,7 @@ The intended free hosting destination is GitHub Pages.
 - Planned URL: https://shout0605-hub.github.io/chanwoo-lee-portfolio/
 - Deployment source: `main` branch, repository root (`/(root)`)
 
-GitHub Pages is the intended free deployment target. A workflow-based deployment pipeline is committed, but the first deployment has not yet run; repository Pages settings and deployment permissions may still need activation.
+GitHub Pages is the intended free deployment target. The workflow is committed and has been triggered, but the first deployment is blocked because GitHub Pages is not enabled for this repository. The workflow token cannot create the Pages site (`Resource not accessible by integration`). One repository-owner action is required before deployment can continue: open **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**, and save. Then rerun the `Deploy portfolio to GitHub Pages` workflow from the Actions tab. The workflow includes an enablement fallback, but the connected integration does not have permission to create the Pages site.
 
 ## Content Notes
 
@@ -66,7 +66,8 @@ GitHub Pages is the intended free deployment target. A workflow-based deployment
 - [ ] Approved original project images and videos integrated across all projects
 - [ ] Desktop/mobile browser and accessibility checks
 - [x] GitHub Actions workflow for GitHub Pages deployment added (`.github/workflows/pages.yml`)
-- [ ] GitHub Pages deployment enabled and first workflow run verified
+- [ ] User action required: enable Pages via Settings → Pages → Source → GitHub Actions
+- [ ] First successful GitHub Pages deployment and live URL verified
 - [ ] Final ZIP package prepared
 
 ## Asset Verification — Milyang / 나를 짓는중 / Project 04
