@@ -103,3 +103,24 @@ This confirms the current blocker is still **homepage source intake**, not a min
 ### Release gate status
 
 No website build, GitHub Pages deployment, or final ZIP is authorized by the current evidence. Continue preserving existing project repositories. When the approved homepage source package becomes available, compare it non-destructively with the existing repository material, reconcile media paths, then test one release snapshot for both Pages and ZIP.
+
+
+## 2026-12-30 — Initial Website Source Implemented
+
+The repository is no longer documentation-only. The following runnable source files were created and re-fetched from the main branch:
+
+- `index.html`
+- `assets/css/style.css`
+- `assets/css/project.css`
+- `assets/js/main.js`
+- `projects/yellow-bloom/index.html`
+- `projects/miryang-arirang/index.html`
+- `projects/beyond-the-light/index.html`
+- `projects/interactive-promotion/index.html`
+- `projects/nareul-jitneunjung/index.html`
+
+The homepage project links and shared stylesheet references were checked. The official project title `나를 짓는중` is used. The placeholder contact email was removed.
+
+This is an initial source implementation, not the final media-integrated release. CSS-generated cover compositions remain temporary. Approved original project artwork/video, final Milyang poster source, Yellow Bloom editable package, independent Project 04 source, and the final `나를 짓는중` video/stills are still pending. BEYOND THE LIGHT's original source remains in repository `1202` and is linked from its detail page rather than duplicated here.
+
+No final ZIP has been created and no live deployment is claimed.
