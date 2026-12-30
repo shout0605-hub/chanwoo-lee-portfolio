@@ -184,3 +184,14 @@ This search did not produce a filename or approval record that conclusively iden
 - Submission-labelled WEBP: technically verified as 1638 × 2048 px, 632,530 bytes, WEBP; not the required JPG/PNG format and not proven to be the approved design.
 - Other named candidates: retain as separate variants; no silent merging.
 - Next decisive evidence: the exact image the user confirmed as 시안1 최종, or its original source/export file with a traceable approval lineage.
+
+
+## 2026-12-30 follow-up verification — exact-name and approval search
+
+A further Library search was run against the exact submission-labelled filename and approval-oriented terms (including “시안1 최종”, “최종 승인”, “최종제출본”, and the 4:5 / 2000px requirements). The search results did not provide a new source file or approval record that resolves the selected final.
+
+The already reviewed file `밀양아리랑대축제__최종제출본_2400x3000_300ppi.webp` remains the only surfaced submission-labelled file in the audit: actual binary metadata was WEBP, 1638 × 2048 px, 632,530 bytes, with no embedded DPI metadata. Its filename's 2400×3000 / 300ppi claim is not supported by the file metadata. It is also not the required JPG/PNG format, and its composition was not confirmed as the user's approved 시안1 final. Do not rename or convert it as if it were the approved design.
+
+Additional poster-title search results remain separate candidates, not approval evidence. In particular, `달빛 아래 영남루 한마당 축제.png`, `달빛 아래 밀양아리랑 대축제.png`, and other watercolor/night-scene variants must not be substituted for 시안1 without the actual approved image or explicit confirmation.
+
+**Decision unchanged:** approved 시안1 final remains unidentified. No candidate was exported, converted, recomposed, or promoted. The next required input is the exact approved 시안1 image or its traceable original export/source.
