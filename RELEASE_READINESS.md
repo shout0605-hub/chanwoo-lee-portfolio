@@ -84,3 +84,22 @@ The Ilumiel cosmetics advertisement is excluded. BEYOND THE LIGHT occupies the v
 ## Release integrity rule
 
 Do not label this repository as the completed portfolio website and do not generate a purported final ZIP from documentation-only contents. The online deployment and downloadable ZIP must be built from the same approved, tested source snapshot. No release is complete until the source, media paths, responsive behavior, and deployment are verified.
+
+
+## 2026-12-30 release gate recheck — repository root and source intake
+
+The repository root was queried again through GitHub's Contents API after the latest poster/source audit updates. The returned root entries are documentation Markdown files plus the empty `.nojekyll` marker. No `index.html`, CSS directory, JavaScript entry point, or production media directory is present in the root listing.
+
+This confirms the current blocker is still **homepage source intake**, not a minor deployment configuration task. The intended GitHub Pages URL in the deployment checklist remains a target address only; this recheck did not establish a published site. A direct attempt to read the GitHub Pages API status was rejected by the connected GitHub fetch endpoint, so no claim is made about the Pages setting itself.
+
+### Rechecked evidence and release decisions
+
+- Milyang: exact-name/approval search still did not identify the approved 시안1 final. The submission-labelled WEBP is 1638 × 2048 px and not an accepted JPG/PNG master; it remains unapproved.
+- Jangseong: exact-name search again surfaced the package README but not the named PSD, SVG, 2048×3072 PNG, or layer-image binaries. Presentation boards remain separate from editable source assets.
+- Project 04: remains unresolved; do not duplicate BEYOND THE LIGHT or move YELLOW BLOOM from Project 01.
+- Project 05: use the official title **나를 짓는중**; composite storyboard and unapproved still candidates are not substitutes for the final video or individually approved scene assets.
+- Homepage: the latest approved source ZIP has not been received/reconciled. The older 2026-12-29 archive remains explicitly excluded as the latest release.
+
+### Release gate status
+
+No website build, GitHub Pages deployment, or final ZIP is authorized by the current evidence. Continue preserving existing project repositories. When the approved homepage source package becomes available, compare it non-destructively with the existing repository material, reconcile media paths, then test one release snapshot for both Pages and ZIP.
