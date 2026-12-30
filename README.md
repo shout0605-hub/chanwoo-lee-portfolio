@@ -22,7 +22,7 @@
 
 ## Current Source Structure
 
-The first runnable homepage source has been created in the repository. It is a responsive one-page portfolio foundation with project filtering and detail dialogs.
+The runnable homepage source and five independent project detail pages have been created. The homepage includes responsive navigation and category filtering; project cards open dedicated detail pages.
 
 ```text
 /
@@ -57,7 +57,7 @@ GitHub Pages will be enabled after the final website source, including the root 
 
 - [x] Repository created
 - [x] Portfolio project outline documented
-- [x] Initial responsive homepage source created (`index.html`, `assets/css/style.css`, `assets/js/main.js`)
+- [x] Responsive homepage source created (`index.html`, `assets/css/style.css`, `assets/js/main.js`)\n- [x] Five independent project detail pages created under `projects/`\n- [x] Homepage project cards linked to the detail pages
 - [x] Source files re-fetched from GitHub after commit
 - [ ] Approved original project images and videos integrated
 - [ ] Project-specific detail pages and verified source demos integrated
