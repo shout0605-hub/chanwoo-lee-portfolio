@@ -94,3 +94,10 @@ No relative media path can be considered live in the personal portfolio until th
 - [ ] Create final asset map with path, project, dimensions, file size, alt text, and intended section.
 - [ ] Test every relative image/video path and browser playback after integration.
 - [ ] Generate the final ZIP only after the assembled site passes checks.
+
+## E. MILEYANG / THE FIRST DOT FINAL ASSET STATUS
+
+- Milyang: `달빛 아래 밀양아리랑 대축제.png` located and visually inspected. Yeongnamnu sign `嶺南樓`, central dancer and traditional performers are visible, but the requested official information/footer area is absent. Not confirmed as approved final 시안1; do not substitute.
+- THE FIRST DOT: `어둠에서 시작된 세계의 설계도.png` is a single composite board containing all eight scene panels and timestamps. It is not eight individual source images. Seven existing 16:9 stills remain unmapped; protagonist reference and individual scene exports remain outstanding.
+- Project 04: `index(1).html` belongs to BEYOND THE LIGHT (Project 03); no independent Project 04 source identified. Do not duplicate it or relabel YELLOW BLOOM.
+- Details: `MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md`.
