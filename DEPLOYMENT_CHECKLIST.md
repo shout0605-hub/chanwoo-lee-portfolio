@@ -56,3 +56,25 @@ Therefore:
 - Do not enable or announce a live portfolio deployment until the real approved homepage source and its dependencies are present.
 - The intended URL above is a target URL only; it is not evidence that a live site currently exists.
 - Do not package the documentation-only repository as the portfolio source ZIP.
+
+ 
+## 2026-12-30 — Initial Source and Project Pages Added
+
+The main branch now contains a responsive homepage, shared project-detail stylesheet, JavaScript navigation/filter behavior, and five independent project detail pages. The homepage cards link to each detail page.
+
+Pre-deployment checks completed:
+- [x] Homepage and five detail pages exist in the repository.
+- [x] Homepage project-card destinations checked.
+- [x] Detail pages reference the shared stylesheet.
+- [x] Official title `나를 짓는중` verified.
+- [x] Placeholder email address removed.
+
+Still required before public release:
+- [ ] Replace temporary CSS artwork with approved original project media.
+- [ ] Integrate/verify original source and video assets per project.
+- [ ] Perform browser-based desktop/mobile, accessibility, and media-load tests.
+- [ ] Configure GitHub Pages publishing source in repository Settings.
+- [ ] Verify deployed URL and build status.
+- [ ] Prepare and verify the final ZIP package.
+
+The GitHub Pages branch publishing source must be set to `main` and `/(root)` in Settings → Pages → Build and deployment → Deploy from a branch. GitHub documents that branch publishing can use the repository root and publishes updates pushed to that source. See https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site.
