@@ -60,7 +60,7 @@ The independent Project 04 — INTERACTIVE PROMOTION remains unresolved. `index(
 
 YELLOW BLOOM source comparison (2026-12-30): `style(4).css` and `style(5).css` are byte-identical (SHA-256 `a7d7e355…d2ce47`); `script(1).js` and `script(2).js` are byte-identical (SHA-256 `b80e83f2…54708e`). `index(4).html` statically matches the CSS/JS structure and references the four `assets/*.png` paths. The four individual image binaries remain unlocated; two related wide product-detail boards are not substitutes. See `YELLOW_BLOOM_SOURCE_VERIFICATION.md`.
 
-## E. THE FIRST DOT
+## E. 나를 짓는중
 
 Seven previously visually inspected Library stills, each 1344×756 (16:9):
 - `S1.webp`
@@ -89,16 +89,16 @@ No relative media path can be considered live in the personal portfolio until th
 - [ ] Identify and checksum each source media binary.
 - [ ] Resolve final Milyang “시안1” identity.
 - [ ] Locate the independent Interactive Promotion project source.
-- [ ] Confirm THE FIRST DOT still-to-scene mapping and missing scene assets.
+- [ ] Confirm 나를 짓는중 still-to-scene mapping and missing scene assets.
 - [ ] Copy one canonical BEYOND THE LIGHT tree from 1202.
 - [ ] Create final asset map with path, project, dimensions, file size, alt text, and intended section.
 - [ ] Test every relative image/video path and browser playback after integration.
 - [ ] Generate the final ZIP only after the assembled site passes checks.
 
-## E. MILEYANG / THE FIRST DOT FINAL ASSET STATUS
+## E. MILEYANG / 나를 짓는중 FINAL ASSET STATUS
 
 - Milyang: `달빛 아래 밀양아리랑 대축제.png` located and visually inspected. Yeongnamnu sign `嶺南樓`, central dancer and traditional performers are visible, but the requested official information/footer area is absent. Not confirmed as approved final 시안1; do not substitute.
-- THE FIRST DOT: `어둠에서 시작된 세계의 설계도.png` is a single composite board containing all eight scene panels and timestamps. It is not eight individual source images. Seven existing 16:9 stills remain unmapped; protagonist reference and individual scene exports remain outstanding.
+- 나를 짓는중: `어둠에서 시작된 세계의 설계도.png` is a single composite board containing all eight scene panels and timestamps. It is not eight individual source images. Seven existing 16:9 stills remain unmapped; protagonist reference and individual scene exports remain outstanding.
 - Project 04: `index(1).html` belongs to BEYOND THE LIGHT (Project 03); no independent Project 04 source identified. Do not duplicate it or relabel YELLOW BLOOM.
 - Details: `MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md`.
 
