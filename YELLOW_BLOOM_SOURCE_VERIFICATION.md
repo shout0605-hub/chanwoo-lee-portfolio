@@ -52,3 +52,24 @@ Do not publish a broken microsite with missing image assets. Do not imply real s
 - [ ] Run browser tests after all files are assembled (desktop/mobile, image loads, cart, totals, checkout preview, form validation, console).
 - [ ] Confirm the exact final product detail board and image set to use in the portfolio.
 - [ ] Integrate only after the full approved source ZIP and matching project assets are available.
+
+
+## 6. Additional poster source-package manifest check — 2026-12-30
+
+A Library search surfaced `README_편집안내.txt` (1,567 bytes), whose contents describe a Jangseong Yellow Flower Festival poster source package containing:
+- `Jangseong_Yellow_Flower_Festival_Layered.psd` — four transparent horizontal layers.
+- `Jangseong_Yellow_Flower_Festival_Illustrator_Template.svg` — Illustrator-openable SVG template.
+- `Jangseong_Yellow_Flower_Festival_Poster_2048x3072.png` — high-resolution PNG preview.
+- Individual `*_*.png` layer images.
+
+The README limits editability: the AI-generated character, landscape and embedded poster lettering are raster-composited; the PSD has four horizontal layout layers, not independently editable character parts or text. The SVG has a hidden `02_EDITABLE_TEXT_GUIDE` group for creating replacement typography. Existing embedded lettering requires background removal/recomposition to replace.
+
+**Verification boundary:** exact-name Library searches in this pass surfaced the README but did not surface the named PSD, SVG, preview PNG or layer PNG binaries. This is a documented package manifest, not proof that the source package is currently available. Do not mark the PSD/SVG as received or package them based on the README alone.
+
+The README warns that the shown 2026 dates are examples and already past, and that the Jangseong logo may be a concept mark. Replace/verify both before any public or print release. Print bleed, CMYK and 300dpi remain printer-dependent checks.
+
+### Current Project 01 asset classification
+- Confirmed presentation boards: campaign/branding/character/product boards.
+- Confirmed code candidates: YELLOW BLOOM product page HTML/CSS/JS, statically paired; four referenced image binaries still missing.
+- Manifest-only package: layered poster PSD/SVG/preview/layer PNGs described in README, binaries not surfaced in exact-name search.
+- Not confirmed: original separate character-part vectors, final official logo, production-ready poster package binaries, final print-ready export.
