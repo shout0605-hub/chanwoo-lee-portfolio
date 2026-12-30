@@ -71,6 +71,10 @@ GitHub Pages will be enabled after the final website source, including the root 
 - [ ] GitHub Pages enabled
 - [ ] Final ZIP package prepared
 
+## YELLOW BLOOM Interactive Audit
+
+- [YELLOW_BLOOM_INTERACTIVE_AUDIT.md](./YELLOW_BLOOM_INTERACTIVE_AUDIT.md) — 황룡이 제품 상세페이지의 장바구니 시연 소스와 통합 주의사항.
+
 ## Media File Manifest
 
 - [MEDIA_FILE_MANIFEST.md](./MEDIA_FILE_MANIFEST.md) — 프로젝트별 확인된 실제 파일명과 통합 대기 항목.
