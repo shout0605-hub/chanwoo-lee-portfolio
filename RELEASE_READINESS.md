@@ -52,3 +52,5 @@ Portfolio placement is recorded as a supporting interactive product-detail proto
 ## Release integrity rule
 
 Do not label the current repository state as the finished portfolio website and do not generate a purported final ZIP from documentation-only contents. The final ZIP and published website must be built from the same approved, tested source snapshot.
+
+- [ ] YELLOW BLOOM original four image assets (`hero.png`, `details.png`, `lifestyle.png`, `package.png`) and browser-level integration test.
