@@ -61,3 +61,10 @@ Do not label the current repository state as the finished portfolio website and 
 - THE FIRST DOT composite 8-scene storyboard board found and inspected; individual scene images/protagonist reference and mapping are still not confirmed.
 - Project 04 remains blocked: `index(1).html` is BEYOND THE LIGHT / Project 03, not an independent promotion-site source.
 - See `MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md`.
+
+## Verified source archive update — 2026-12-30
+
+- YELLOW BLOOM media assets are no longer missing: all four exact paths (`hero.png`, `details.png`, `lifestyle.png`, `package.png`) were found in `Hwangryongi_Online_Store_Detail_Website.zip`; SHA-256 and dimensions are documented in `YELLOW_BLOOM_VERIFIED_SOURCE_BUNDLE_MAP.md`.
+- The newer interactive code is in `Yellow_Bloom_Store_Upgrade.zip`. Merge the newer HTML/CSS/JS with the older archive's `assets/` folder. The merged ZIP itself has not yet been produced.
+- Milyang file with `2400x3000_300ppi` in its name is actually 1638×2048 WebP and has no embedded DPI; composition identity vs approved 시안1 is unconfirmed.
+- Portfolio homepage source and independent Project 04 source remain release blockers.
