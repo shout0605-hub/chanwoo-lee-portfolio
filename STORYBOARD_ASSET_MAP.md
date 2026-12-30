@@ -64,3 +64,8 @@ Do not present the storyboard as proof that the final film is complete, and do n
 ## 6. Official title correction — 2026-12-30
 
 The official project title is **나를 짓는중**. Do not display the former English working title as the portfolio project name. The storyboard timing and asset verification status remain unchanged.
+
+
+## 7. Embedded title in the composite board — 2026-12-30
+
+The original composite storyboard image visibly contains the legacy English working title in its artwork. This embedded text is part of the historical source image and does not override the user's explicit correction: the official portfolio-facing project title is **나를 짓는중**. Do not reproduce the embedded English wording in website headings, project cards, captions, or public case-study copy. If the board is shown as a process artifact, either crop/cover the title area in a clearly labelled presentation treatment or accompany it with the corrected official title; do not modify the source image and claim it is the original.
