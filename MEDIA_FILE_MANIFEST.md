@@ -58,6 +58,8 @@ Placement: treat YELLOW BLOOM as an interactive product-detail prototype support
 
 The independent Project 04 — INTERACTIVE PROMOTION remains unresolved. `index(1).html` is BEYOND THE LIGHT and must not be relabelled as a second project.
 
+YELLOW BLOOM source comparison (2026-12-30): `style(4).css` and `style(5).css` are byte-identical (SHA-256 `a7d7e355…d2ce47`); `script(1).js` and `script(2).js` are byte-identical (SHA-256 `b80e83f2…54708e`). `index(4).html` statically matches the CSS/JS structure and references the four `assets/*.png` paths. The four individual image binaries remain unlocated; two related wide product-detail boards are not substitutes. See `YELLOW_BLOOM_SOURCE_VERIFICATION.md`.
+
 ## E. THE FIRST DOT
 
 Seven previously visually inspected Library stills, each 1344×756 (16:9):
