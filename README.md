@@ -22,7 +22,7 @@
 
 ## Current Source Structure
 
-The runnable homepage source and five independent project detail pages have been created. The homepage includes responsive navigation and category filtering; project cards open dedicated detail pages.
+The runnable homepage and five independent project detail pages are connected. The homepage includes responsive navigation and category filtering; all five project cards link to their dedicated detail pages.
 
 ```text
 /
@@ -34,7 +34,7 @@ The runnable homepage source and five independent project detail pages have been
     └── js/main.js
 ```
 
-Project artwork currently uses CSS-generated temporary compositions. Replace these with verified, approved original images and videos before final publication. The project detail dialogs clearly identify outstanding source/media integration.
+Project artwork and media are in mixed states: BEYOND THE LIGHT uses source-linked original media; other project thumbnails and some detail visuals remain concept compositions until approved original assets are integrated. The interactive promotion and AI cinematic pages include clearly labeled concept visualizations where final source media is not yet available.
 
 ## Deployment
 
