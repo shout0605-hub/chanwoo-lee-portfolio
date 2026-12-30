@@ -50,11 +50,13 @@ Source code gallery mapping: g1–g9 resolve to the corresponding `assets/images
 Separate vertical candidate:
 - `기획3.mp4` — previously identified as 1080×1920, approximately 24 seconds, 9:16. Not referenced by the current 1202 site's two-video player; keep as a separate candidate until a distinct intended slot is approved.
 
-## D. INTERACTIVE PROMOTION
+## D. INTERACTIVE PROMOTION / YELLOW BLOOM CLARIFICATION
 
-No separate confirmed source filenames are established yet. A retrieved `index(1).html` is titled/navigated as BEYOND THE LIGHT and references the same g1–g9 gallery/ticket demonstration. It must not be relabelled as a second project.
+A separate Library source set for `YELLOW BLOOM — 황룡이 플라워 키링` has now been identified: `index(4).html` (latest located HTML candidate), `style(4).css` / `style(5).css`, `script(1).js` / `script(2).js`, and the README's expected `assets/hero.png`, `assets/details.png`, `assets/lifestyle.png`, `assets/package.png`. The page includes product-detail content and a demo-only cart/order preview. Candidate versions have not yet been byte-compared or proven to form a matching bundle; the normalized names in README/HTML differ from the version-suffixed Library filenames.
 
-Required: locate the actual independent project's own HTML/CSS/JS and media. Until then, the project remains a placeholder in the portfolio plan and is excluded from media import.
+Placement: treat YELLOW BLOOM as an interactive product-detail prototype supporting Project 01 (Jangseong), not as an independent Project 04 unless the user explicitly confirms that project mapping. This prevents duplicate representation of the same Hwangryongi concept. See `YELLOW_BLOOM_INTERACTIVE_AUDIT.md`.
+
+The independent Project 04 — INTERACTIVE PROMOTION remains unresolved. `index(1).html` is BEYOND THE LIGHT and must not be relabelled as a second project.
 
 ## E. THE FIRST DOT
 
