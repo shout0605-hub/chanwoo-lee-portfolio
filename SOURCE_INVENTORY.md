@@ -35,7 +35,7 @@ Do not maintain two independent copies in the portfolio package. Treat the curre
   2. THE SPIRIT OF ARIRANG — Milyang Arirang Grand Festival
   3. BEYOND THE LIGHT — Video / Motion Graphics
   4. INTERACTIVE PROMOTION — Interactive Promotion Website
-  5. THE FIRST DOT — AI Cinematic Video
+  5. 나를 짓는중 — AI Cinematic Video
 - Exclude the Ilumiel cosmetics advertisement; use BEYOND THE LIGHT instead.
 - Responsive desktop/tablet/mobile layouts; editorial, image-led design.
 - Hwangryongi is a supporting guide/mascot; the user's brand and portfolio work remain the focus.
