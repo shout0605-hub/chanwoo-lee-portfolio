@@ -15,7 +15,7 @@ This checklist is preparation only. Do not publish the site until the latest app
 - [ ] 02 — THE SPIRIT OF ARIRANG: use the confirmed final poster artwork; keep the sign text “嶺南樓” intact.
 - [ ] 03 — BEYOND THE LIGHT: use the approved video project; preserve its vertical 9:16 presentation.
 - [ ] 04 — INTERACTIVE PROMOTION: present the exhibition website as an interaction demo; clearly label concept dates, venue, prices, and booking flow.
-- [ ] 05 — THE FIRST DOT: show only the storyboard and scene assets that actually exist; do not imply missing scene stills are complete.
+- [ ] 05 — 나를 짓는중: show only the storyboard and scene assets that actually exist; do not imply missing scene stills are complete.
 - [ ] Exclude the Ilumiel cosmetics advertisement.
 
 ## 3. Visual and responsive QA
