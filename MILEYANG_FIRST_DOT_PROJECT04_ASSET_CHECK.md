@@ -163,3 +163,24 @@ Consequences:
 - DPI metadata is absent; pixel dimensions, rather than the filename, should govern the digital submission check.
 
 This technical verification does not resolve the visual/approval gaps recorded in section 10. The file remains a submission-labelled candidate, not a confirmed approved “시안1 최종”.
+
+
+## 12. Follow-up exact-name Library search — 2026-12-30
+
+A further Library search using the approval wording ("시안1 최종", "최종 승인본", "최종제출본", "4:5", "2000px") surfaced additional named image candidates:
+
+| File | Search-index visual description | Assessment |
+|---|---|---|
+| `달빛 아래 영남루 한마당 축제.png` | Moonlit Yeongnamnu, central female dancer, left-side ribbon performer, right-side percussion group, dark indigo/gold palette; top-left space reserved for title. | Candidate artwork; search metadata does not establish user approval or a completed official information footer. |
+| `달빛 아래 밀양아리랑 대축제.png` | Moonlit pavilion, central dancer, left-side ribbon performer and percussion group; festival title and slogan are described as already rendered. | Title-bearing candidate, but not evidence of the approved 시안1 final; the indexed description also flags a watermark. |
+| `달빛 아래 전통 축제의 춤.png` | 4:5 traditional performance illustration with Yeongnamnu, central dancer, ribbon performer and percussion group; no text other than pavilion sign. | Artwork-only candidate, not a completed submission poster. |
+| `밀양아리랑 대축제의 빛나는 춤 alegro.png` | Watercolor direction with Yeongnamnu, central dancer, sangmo-style ribbon performer, drummers, title and event information. | Different visual branch; indexed description flags a watermark. Do not substitute for the selected 시안1 without approval. |
+
+This search did not produce a filename or approval record that conclusively identifies the user's selected **시안1 최종**. Search-index descriptions are discovery evidence, not a substitute for opening the exact original and confirming its approval lineage. No candidate has been promoted, recomposed, cropped, or exported as final.
+
+### Current decision
+
+- Approved 시안1 final: **not yet identified**.
+- Submission-labelled WEBP: technically verified as 1638 × 2048 px, 632,530 bytes, WEBP; not the required JPG/PNG format and not proven to be the approved design.
+- Other named candidates: retain as separate variants; no silent merging.
+- Next decisive evidence: the exact image the user confirmed as 시안1 최종, or its original source/export file with a traceable approval lineage.
