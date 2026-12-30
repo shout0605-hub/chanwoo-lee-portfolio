@@ -6,8 +6,15 @@ Last checked: 2026-12-30
 
 | Original filename | Project | Current classification | Dimensions | Format | File size |
 |---|---|---|---:|---|---:|
+| `S4시작.webp` | THE FIRST DOT | S4 opening-frame visual; filename retained as supplied | dimensions not re-verified in this pass | WebP | 26,688 bytes |
 | `S4끝.webp` | THE FIRST DOT | S4 ending-frame visual; filename retained as supplied | 1344 × 756 px | WebP | 24,340 bytes |
 | `S5.webp` | THE FIRST DOT | S5 scene visual; filename retained as supplied | 1344 × 756 px | WebP | 70,588 bytes |
+
+## Previously received asset
+
+| Original filename | Project | Current classification | Dimensions | Format | File size |
+|---|---|---|---:|---|---:|
+| `S4시작.webp` | THE FIRST DOT | S4 opening-frame visual; registered from Library inventory | not re-verified in this pass | WebP | 26,688 bytes |
 
 ## Visual review notes
 
@@ -19,9 +26,10 @@ Last checked: 2026-12-30
 
 ## Integration status
 
-- [x] Original filenames and dimensions recorded.
+- [x] Original filenames and available file sizes recorded.
+- [ ] Re-verify `S4시작.webp` dimensions and inspect its visual content.
 - [x] Visual content reviewed.
-- [ ] Binary files copied into the portfolio repository.
+- [ ] Binary files copied into the portfolio repository (all three assets).
 - [ ] Referenced from the THE FIRST DOT project detail page.
 - [ ] Checked in desktop and mobile layouts.
 - [ ] Included in the final distributable ZIP.
