@@ -78,3 +78,24 @@ Still required before public release:
 - [ ] Prepare and verify the final ZIP package.
 
 The GitHub Pages branch publishing source must be set to `main` and `/(root)` in Settings → Pages → Build and deployment → Deploy from a branch. GitHub documents that branch publishing can use the repository root and publishes updates pushed to that source. See https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site.
+
+
+## 8. GitHub Pages deployment result — 2026-12-30 (latest verification)
+
+This section supersedes the earlier pending Pages-activation notes in sections 4, 6, and 7.
+
+- [x] Repository Settings → Pages was configured by the repository owner to use GitHub Actions.
+- [x] Workflow run #7, attempt 2: https://github.com/shout0605-hub/chanwoo-lee-portfolio/actions/runs/52667830676
+- [x] Build job completed successfully.
+- [x] Deploy job completed successfully.
+- [x] Confirmed repository source files exist: root index.html, assets/css/style.css, assets/js/main.js, and all five project detail pages.
+- [ ] Independently verify the public URL in a browser. The deployment workflow reports success, but the external browser/network check was unavailable during this verification; do not describe the site as browser-QA-approved yet.
+
+Expected public URL: https://shout0605-hub.github.io/chanwoo-lee-portfolio/
+
+## 9. Remaining release work
+
+- [ ] Integrate approved original artwork and media into the repository. Current project pages still distinguish original assets from CSS concept artwork and temporary visuals.
+- [ ] Complete browser-based desktop/mobile and direct-route checks after public URL access is available.
+- [ ] Check all image/video network requests, keyboard behavior, and contact destination.
+- [ ] Build and verify a ZIP from the exact deployed source, including all required local media. Do not label a documentation-only or incomplete-media archive as final.
