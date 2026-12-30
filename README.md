@@ -57,12 +57,15 @@ GitHub Pages is the intended free deployment target. Its live status has not yet
 
 - [x] Repository created
 - [x] Portfolio project outline documented
-- [x] Responsive homepage source created (`index.html`, `assets/css/style.css`, `assets/js/main.js`)\n- [x] Five independent project detail pages created under `projects/`\n- [x] Homepage project cards linked to the detail pages
-- [x] Source files re-fetched from GitHub after commit
-- [ ] Approved original project images and videos integrated
-- [ ] Project-specific detail pages and verified source demos integrated
+- [x] Responsive homepage source created (`index.html`, `assets/css/style.css`, `assets/js/main.js`)
+- [x] Five independent project detail pages created under `projects/`
+- [x] Homepage project cards linked to all five detail pages
+- [x] Project 02 final-submission case study content added
+- [x] Project 04 interactive concept demo added (three selectable themes)
+- [x] Project 05 eight-scene storyboard and visual direction added
+- [ ] Approved original project images and videos integrated across all projects
 - [ ] Desktop/mobile browser and accessibility checks
-- [ ] GitHub Pages enabled
+- [ ] GitHub Pages deployment enabled and verified
 - [ ] Final ZIP package prepared
 
 ## Asset Verification — Milyang / 나를 짓는중 / Project 04
