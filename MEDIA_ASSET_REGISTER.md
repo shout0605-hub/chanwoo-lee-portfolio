@@ -10,18 +10,12 @@ Last checked: 2026-12-30
 | `S4끝.webp` | THE FIRST DOT | S4 ending-frame visual; filename retained as supplied | 1344 × 756 px | WebP | 24,340 bytes |
 | `S5.webp` | THE FIRST DOT | S5 scene visual; filename retained as supplied | 1344 × 756 px | WebP | 70,588 bytes |
 
-## Previously received asset
-
-| Original filename | Project | Current classification | Dimensions | Format | File size |
-|---|---|---|---:|---|---:|
-| `S4시작.webp` | THE FIRST DOT | S4 opening-frame visual; registered from Library inventory | not re-verified in this pass | WebP | 26,688 bytes |
-
 ## Visual review notes
 
-- Both files are landscape 16:9 images.
+- `S4끝.webp` and `S5.webp` were visually reviewed as landscape 16:9 images. `S4시작.webp` is registered from the Library inventory but its dimensions and visual content still need re-verification.
 - `S4끝.webp` shows the male protagonist standing against a black background, with a warm glowing point at the chest and luminous geometric crack-like details across the face, neck, and hands.
 - `S5.webp` is a close-up of the same male protagonist, with translucent golden geometric / glass-like details across the face.
-- These are registered as newly received source assets. The original files have not been edited.
+- All three filenames are registered as source assets. The original files have not been edited.
 - This register records the assets but does not contain the binary image files.
 
 ## Integration status
@@ -36,4 +30,4 @@ Last checked: 2026-12-30
 
 ## Notes
 
-Do not treat these two images as the complete THE FIRST DOT image set. Other scene images and the approved current website source still need to be reconciled before final packaging.
+Do not treat these three registered images as the complete THE FIRST DOT image set. Other scene images and the approved current website source still need to be reconciled before final packaging.
