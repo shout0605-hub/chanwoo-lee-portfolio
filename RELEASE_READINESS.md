@@ -4,72 +4,83 @@ Checked: 2026-12-30
 Repository: shout0605-hub/chanwoo-lee-portfolio
 Target branch: main
 
-## Current repository check
+## Release status
 
-The repository root currently contains documentation and the GitHub Pages marker only:
-- `.nojekyll`
-- `README.md`
-- `DEPLOYMENT_CHECKLIST.md`
-- `SOURCE_INVENTORY.md`
-- `MEDIA_ASSET_REGISTER.md`
+**Not ready for final release.** The repository is currently a documentation / verification workspace. It does not yet contain the approved personal-portfolio homepage source, complete project media, or a tested release ZIP. Do not publish the documentation-only repository as the finished portfolio.
 
-No deployable website entry point (`index.html`), stylesheet, JavaScript bundle, project media directory, or final ZIP is currently present in this repository.
+## Confirmed portfolio structure
 
-## Newly received assets
+The planned portfolio contains five projects:
 
-Two THE FIRST DOT images have been visually reviewed and catalogued:
-- `S4끝.webp` — 1344 × 756, WebP
-- `S5.webp` — 1344 × 756, WebP
+1. 장성 황룡강 노란꽃축제 — BRANDING · POSTER DESIGN
+2. 밀양아리랑 대축제 — POSTER DESIGN
+3. BEYOND THE LIGHT — VIDEO · MOTION GRAPHICS
+4. 인터랙티브 프로모션 웹사이트 — WEB · INTERACTION
+5. 나를 짓는중 — AI · CINEMATIC VIDEO
 
-They are recorded in `MEDIA_ASSET_REGISTER.md`. The binary image files have not yet been copied into this GitHub repository.
+The Ilumiel cosmetics advertisement is excluded. BEYOND THE LIGHT occupies the video-advertising project slot. The official title of Project 05 is **나를 짓는중**.
 
+## Verified source and media status
 
-## Additional source discovery — YELLOW BLOOM
+### YELLOW BLOOM / Project 01 supporting prototype
 
-The Library now contains a located YELLOW BLOOM product-detail / cart-demo source set:
-- `index(4).html` (latest located HTML candidate)
-- `style(4).css` / `style(5).css` (candidate CSS versions)
-- `script(1).js` / `script(2).js` (candidate JavaScript versions)
-- Expected image paths: `assets/hero.png`, `assets/details.png`, `assets/lifestyle.png`, `assets/package.png`
+- The newer storefront HTML/CSS/JS files are verified in `Yellow_Bloom_Store_Upgrade.zip`.
+- The four exact image assets required by that HTML are verified in `Hwangryongi_Online_Store_Detail_Website.zip`.
+- A checksum-based merge recipe is documented in `YELLOW_BLOOM_VERIFIED_SOURCE_BUNDLE_MAP.md`.
+- The merged website ZIP has **not** yet been generated or browser-tested.
+- Cart and checkout are demonstration interactions only; there is no real payment or order backend.
+- Keep this as supporting material under Project 01, not as the independent Project 04.
 
-The README describes normalized bundle names (`index.html`, `style.css`, `script.js`), while Library search surfaced version-suffixed filenames. Candidate binaries and image assets have not yet been compared/assembled. The cart and order preview are demo-only, with no real payment or order submission.
+### Project 02 — 밀양아리랑 대축제
 
-Portfolio placement is recorded as a supporting interactive product-detail prototype under Project 01 (Jangseong), not as the unresolved independent Project 04. See `YELLOW_BLOOM_INTERACTIVE_AUDIT.md`.
+- The user confirmed **시안1 최종** as the selected artwork.
+- Several visually relevant files have been found, but none has been conclusively matched to the approved final export.
+- A file named `밀양아리랑대축제__최종제출본_2400x3000_300ppi.webp` is actually 1,638 × 2,048 WebP with no embedded DPI. Its composition identity versus 시안1 is unconfirmed.
+- Do not substitute any candidate image for the approved 시안1.
+- Required final export remains vertical 4:5, long side at least 2,000 px, JPG or PNG, and no more than 10 MB.
 
-## Release blockers
+### Project 03 — BEYOND THE LIGHT
 
-- [ ] Obtain the approved latest website source package (ZIP or complete source files).
-- [ ] Confirm the package is the intended latest version, not the previously generated 2026-12-29 archive.
-- [ ] Compare its HTML/CSS/JS and assets against the six existing project repositories.
-- [ ] Confirm the five portfolio projects and the final project ordering/content.
-- [ ] Ensure BEYOND THE LIGHT is included and the Ilumiel cosmetics advertisement is excluded.
-- [ ] Match THE FIRST DOT scene assets to their intended sequence; do not assume the two newly received images are the complete set.
-- [ ] Copy approved binary media into the website and verify every referenced path.
-- [ ] Test responsive layout, navigation, media loading, and missing-resource errors.
-- [ ] Publish the verified website to GitHub Pages.
-- [ ] Produce a ZIP from the exact same verified release contents.
+- The located website source is assigned to Project 03.
+- The separate `기획3.mp4` asset is a 9:16 vertical promo candidate and is not automatically interchangeable with the site's landscape video slots.
+- The site includes sample exhibition/ticket information and a demo ticket flow; do not present those as a verified real event or functioning ticketing service.
+- See `BEYOND_THE_LIGHT_ASSET_AUDIT.md`.
+
+### Project 04 — 인터랙티브 프로모션 웹사이트
+
+- No independent Project 04 HTML/CSS/JS source bundle or confirmed original image set has been identified.
+- The matching media-art exhibition source `index(1).html` belongs to BEYOND THE LIGHT / Project 03.
+- Do not duplicate Project 03 or relabel YELLOW BLOOM as Project 04.
+- Keep this project slot unresolved until its actual source assets are identified.
+
+### Project 05 — 나를 짓는중
+
+- One composite eight-panel storyboard board is verified, with an approximately 80-second sequence and eight timecoded beats.
+- Seven separate 16:9 S-series stills have been reviewed, but their mapping to the eight storyboard scenes is not confirmed. `S2.webp` and `S2(1).webp` appear visually identical; byte-level deduplication is not yet verified.
+- The composite storyboard is a planning reference, not eight independent scene images.
+- A standalone approved protagonist reference image, eight individually exported scene stills, and the final video export remain unconfirmed.
+- Use only the official title **나를 짓는중** in portfolio-facing content.
+- See `STORYBOARD_ASSET_MAP.md`.
+
+### Personal portfolio homepage source
+
+- The approved latest homepage ZIP or complete source set has not yet been received and reconciled.
+- The previously generated 2026-12-29 archive is not to be treated as the latest approved source.
+- The six existing project repositories must be preserved and checked non-destructively when the latest homepage source arrives.
+
+## Remaining release gates
+
+- [ ] Receive and identify the approved latest personal-portfolio homepage source package.
+- [ ] Compare its HTML/CSS/JS and media against the existing project repositories without overwriting unrelated projects.
+- [ ] Identify the exact approved Milyang 시안1 final export.
+- [ ] Identify the independent Project 04 source and original media, or agree on an accurate portfolio treatment if it is unavailable.
+- [ ] Confirm the final video and approved media set for 나를 짓는중; map stills only when evidence supports the match.
+- [ ] Assemble the verified YELLOW BLOOM merge and run browser-level checks.
+- [ ] Integrate approved project media and verify every referenced asset path.
+- [ ] Test responsive layout, navigation, interactions, video playback, image loading, keyboard behavior, and missing-resource/console errors.
+- [ ] Publish the tested website to GitHub Pages.
+- [ ] Generate the ZIP from the exact same verified release snapshot.
 
 ## Release integrity rule
 
-Do not label the current repository state as the finished portfolio website and do not generate a purported final ZIP from documentation-only contents. The final ZIP and published website must be built from the same approved, tested source snapshot.
-
-- [ ] YELLOW BLOOM original four image assets (`hero.png`, `details.png`, `lifestyle.png`, `package.png`) and browser-level integration test.
-
-## Additional visual asset verification — 2026-12-30
-
-- Milyang candidate `달빛 아래 밀양아리랑 대축제.png` inspected; not accepted as final because the requested official footer/info area is missing and final 시안1 identity is unconfirmed.
-- THE FIRST DOT composite 8-scene storyboard board found and inspected; individual scene images/protagonist reference and mapping are still not confirmed.
-- Project 04 remains blocked: `index(1).html` is BEYOND THE LIGHT / Project 03, not an independent promotion-site source.
-- See `MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md`.
-
-## Verified source archive update — 2026-12-30
-
-- YELLOW BLOOM media assets are no longer missing: all four exact paths (`hero.png`, `details.png`, `lifestyle.png`, `package.png`) were found in `Hwangryongi_Online_Store_Detail_Website.zip`; SHA-256 and dimensions are documented in `YELLOW_BLOOM_VERIFIED_SOURCE_BUNDLE_MAP.md`.
-- The newer interactive code is in `Yellow_Bloom_Store_Upgrade.zip`. Merge the newer HTML/CSS/JS with the older archive's `assets/` folder. The merged ZIP itself has not yet been produced.
-- Milyang file with `2400x3000_300ppi` in its name is actually 1638×2048 WebP and has no embedded DPI; composition identity vs approved 시안1 is unconfirmed.
-- Portfolio homepage source and independent Project 04 source remain release blockers.
-
-
-## Official project title correction — 2026-12-30
-
-The AI cinematic video project's official title is **나를 짓는중**. Use this title in the portfolio, project cards, detail page, and asset labels. Existing storyboard and media verification notes remain valid; this naming correction does not clear any media or release blockers.
+Do not label this repository as the completed portfolio website and do not generate a purported final ZIP from documentation-only contents. The online deployment and downloadable ZIP must be built from the same approved, tested source snapshot. No release is complete until the source, media paths, responsive behavior, and deployment are verified.
