@@ -30,7 +30,7 @@ Project: 나를 짓는중
 - [x] Visually inspect S4 ending and S5 images.
 - [x] Inspect S1, S2, S2(1), S3, and S4 opening images.
 - [x] Confirm S2 and S2(1) are visually duplicate images; byte-level identity remains unverified.
-- [ ] Confirm intended storyboard order against the approved 나를 짓는중 storyboard; current S1–S5 grouping follows filenames.
+- [ ] Confirm the intended placement of each S-series still against the approved eight-scene storyboard; filenames are not evidence of scene/timecode mapping.
 - [ ] Copy approved binary media into the portfolio repository.
 - [ ] Reference the approved assets from the 나를 짓는중 project detail page.
 - [ ] Check desktop and mobile layouts and image loading.
@@ -39,3 +39,10 @@ Project: 나를 짓는중
 ## Notes
 
 Do not treat the seven located files as the complete 나를 짓는중 production package. The approved current website source and any remaining scene assets still need to be reconciled before final packaging.
+
+
+## 2026-12-30 clarification
+
+The seven S-series files are a visual-development set, not seven confirmed consecutive final scenes. The two S2 files are visually matching but have not been compared byte-for-byte. Do not assign any of these stills to storyboard scene numbers or timecodes without direct production evidence.
+
+The composite storyboard sheet is a separate source asset, not eight individually exported scene images. Its embedded legacy English working-title artwork must not be reused as the official project title. Public-facing title remains **나를 짓는중**; any presentation treatment of the composite must visibly use the corrected title and must not be represented as an unmodified original.
