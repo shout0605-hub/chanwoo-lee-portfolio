@@ -10,7 +10,7 @@
 2. **THE SPIRIT OF ARIRANG** — 밀양아리랑 대축제
 3. **BEYOND THE LIGHT** — Video / Motion Graphics
 4. **INTERACTIVE PROMOTION** — Interactive Promotion Website
-5. **THE FIRST DOT** — AI Cinematic Video
+5. **나를 짓는중** — AI Cinematic Video
 
 ## Site Direction
 
@@ -40,7 +40,7 @@ The final structure will be confirmed against the latest approved source files b
     ├── spirit-of-arirang/
     ├── beyond-the-light/
     ├── interactive-promotion/
-    └── the-first-dot/
+    └── nareul-jitneunjung/
 ```
 
 ## Deployment
@@ -73,7 +73,7 @@ GitHub Pages will be enabled after the final website source, including the root 
 
 ## Asset Verification — Milyang / THE FIRST DOT / Project 04
 
-- [MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md](./MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md) — 밀양아리랑 최종 후보, THE FIRST DOT 스토리보드, 독립 Project 04 원본 확인 결과.
+- [MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md](./MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md) — 밀양아리랑 최종 후보, 나를 짓는중 스토리보드, 독립 Project 04 원본 확인 결과.
 
 ## YELLOW BLOOM Interactive Audit
 
