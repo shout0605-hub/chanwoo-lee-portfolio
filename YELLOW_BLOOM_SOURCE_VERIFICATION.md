@@ -73,3 +73,12 @@ The README warns that the shown 2026 dates are examples and already past, and th
 - Confirmed code candidates: YELLOW BLOOM product page HTML/CSS/JS, statically paired; four referenced image binaries still missing.
 - Manifest-only package: layered poster PSD/SVG/preview/layer PNGs described in README, binaries not surfaced in exact-name search.
 - Not confirmed: original separate character-part vectors, final official logo, production-ready poster package binaries, final print-ready export.
+
+
+## 2026-12-30 follow-up verification — source binary recheck
+
+A second exact-filename Library search was run for the three named package deliverables (`Jangseong_Yellow_Flower_Festival_Layered.psd`, `Jangseong_Yellow_Flower_Festival_Illustrator_Template.svg`, and `Jangseong_Yellow_Flower_Festival_Poster_2048x3072.png`), as well as the PSD layer PNG naming pattern. The search again surfaced the package README, but did not surface any of those named binary deliverables or a matching layer-image set.
+
+Separately surfaced Jangseong PNGs are presentation boards, poster concepts, character/product boards, or campaign mockups. They are useful portfolio presentation candidates but do not prove receipt of the editable PSD/SVG package or the four original image assets referenced by the product-page code. Existing board previews must not be sliced and relabelled as original assets.
+
+**Decision unchanged:** the package remains manifest-only in the currently searchable Library evidence. Keep the PSD, SVG, high-resolution poster preview, and individual layer PNGs marked **not verified as received**. The 2026 sample date and concept logo cautions in the README remain release blockers until replaced/verified.
