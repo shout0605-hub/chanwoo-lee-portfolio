@@ -46,3 +46,23 @@ Do not treat the seven located files as the complete 나를 짓는중 production
 The seven S-series files are a visual-development set, not seven confirmed consecutive final scenes. The two S2 files are visually matching but have not been compared byte-for-byte. Do not assign any of these stills to storyboard scene numbers or timecodes without direct production evidence.
 
 The composite storyboard sheet is a separate source asset, not eight individually exported scene images. Its embedded legacy English working-title artwork must not be reused as the official project title. Public-facing title remains **나를 짓는중**; any presentation treatment of the composite must visibly use the corrected title and must not be represented as an unmodified original.
+
+
+## 2026-12-30 follow-up media search
+
+A second Library search was performed for the official title **나를 짓는중**, the eight-scene storyboard, the S-series filenames, the protagonist reference, and likely final-video terms (MP4 / rendered video / final export).
+
+### Results
+
+- Reconfirmed the composite storyboard source: `어둠에서 시작된 세계의 설계도.png` (2,275,804 bytes). It contains all eight storyboard panels and production guidance in one composite image. The embedded artwork still carries the legacy English working title; do not use that as the official project title. Public-facing title remains **나를 짓는중**.
+- Reconfirmed the separate concept candidate `황금빛 우주 도시를 바라보는 여행자.png` (2,914,978 bytes). It is a 16:9 wide cinematic world-building image with a rear-view male figure. It is not an approved protagonist reference and does not exactly match storyboard Scene 04 or Scene 07.
+- The seven S-series stills remain the only located individual transformation/study stills in this search: S1, S2, S2(1), S3, S4시작, S4끝, S5. Each was previously visually reviewed at 1344 × 756 px. They are not confirmed as the eight storyboard scene exports.
+- No clearly identifiable final `.mp4` render, standalone protagonist reference image, or eight separately exported scene stills was surfaced by this search. This is a search result only; it does not prove such files do not exist elsewhere in the Library.
+
+### Updated integration decision
+
+1. Use the composite storyboard only as a planning/behind-the-scenes asset, with the official Korean project title supplied separately in portfolio-facing presentation.
+2. Keep the golden cosmic traveler image as an unapproved supplementary concept image, not the canonical protagonist reference.
+3. Keep S-series images in a visual-development gallery until the user-approved edit or production mapping is available.
+4. Do not fabricate a finished-video embed or label any still as a final scene.
+5. Continue to hold website media integration and final ZIP packaging until the actual approved video/source bundle and homepage source are reconciled.
