@@ -95,3 +95,7 @@ Cross-project media paths, duplicate source checks, Library asset status, and un
 ## Source Candidate Disambiguation
 
 - [SOURCE_CANDIDATE_DISAMBIGUATION.md](./SOURCE_CANDIDATE_DISAMBIGUATION.md) — 이름이 비슷한 HTML 원본을 실제 내용으로 대조해 프로젝트별 오배치를 방지.
+
+## YELLOW BLOOM Verified Source Bundle Map
+
+- [YELLOW_BLOOM_VERIFIED_SOURCE_BUNDLE_MAP.md](./YELLOW_BLOOM_VERIFIED_SOURCE_BUNDLE_MAP.md) — 최신 인터랙션 코드 ZIP과 이미지 자산 ZIP을 해시로 대조한 통합 방법, 밀양 최종 파일 메타데이터 검증.
