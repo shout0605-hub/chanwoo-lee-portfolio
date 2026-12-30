@@ -83,3 +83,15 @@ Recommended content hierarchy for the BEYOND THE LIGHT project detail page:
 ## 6. Current status
 
 The HTML and JavaScript source text has been inspected. The actual image/video binaries, matching CSS version, and final runtime behavior have not all been verified in this audit. This document is an integration specification, not a claim that the site has passed final QA or that the personal portfolio ZIP is complete.
+
+
+## 2026-12-30 — Portfolio Project 03 Integration
+
+The portfolio detail page for BEYOND THE LIGHT now links the confirmed source assets from `shout0605-hub/1202`:
+
+- Gallery: g1–g9; responsive WebP variants and JPG fallback.
+- Films: `assets/videos/conv.mp4` and `assets/videos/exp.mp4`.
+- Homepage card: uses source image g7.
+- Original project source repository is linked from the detail page.
+
+No files in repository 1202 were changed. The portfolio uses remote raw asset URLs for now. This is suitable for online rendering subject to browser/network validation, but it does not yet produce a self-contained offline ZIP. The source project's ticket/reservation interactions are demo-only; no real booking or payment claims are made.
