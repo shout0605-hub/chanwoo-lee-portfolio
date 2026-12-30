@@ -104,4 +104,12 @@ This is a storyboard/asset audit update only; no media binaries were copied into
 
 ## 8. Project title correction — 2026-12-30
 
-The user has clarified that the official project title is **“나를 짓는중”**. The previous working label “THE FIRST DOT” is not the project title and must not appear as the portfolio-facing title. Use “나를 짓는중” in the website, project cards, case-study headings, asset labels and future documentation. Existing filenames or historical references may remain unchanged only where renaming would break file identity or traceability.
+The user has clarified that the official project title is **“나를 짓는중”**. The previous working label “나를 짓는중” is not the project title and must not appear as the portfolio-facing title. Use “나를 짓는중” in the website, project cards, case-study headings, asset labels and future documentation. Existing filenames or historical references may remain unchanged only where renaming would break file identity or traceability.
+
+
+## 8. Official project title correction — 2026-12-30
+
+The user corrected the official Korean project title: **나를 짓는중**.
+All portfolio-facing titles, project cards, detail-page headings, storyboard references, and asset labels must use **나를 짓는중**. The former English working title is not the project title and must not be presented as the official name.
+
+The existing eight-scene storyboard content, timings, and asset verification decisions remain unchanged. This is a naming correction only.
