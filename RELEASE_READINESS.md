@@ -1,0 +1,41 @@
+# Final Release Readiness
+
+Checked: 2026-12-30
+Repository: shout0605-hub/chanwoo-lee-portfolio
+Target branch: main
+
+## Current repository check
+
+The repository root currently contains documentation and the GitHub Pages marker only:
+- `.nojekyll`
+- `README.md`
+- `DEPLOYMENT_CHECKLIST.md`
+- `SOURCE_INVENTORY.md`
+- `MEDIA_ASSET_REGISTER.md`
+
+No deployable website entry point (`index.html`), stylesheet, JavaScript bundle, project media directory, or final ZIP is currently present in this repository.
+
+## Newly received assets
+
+Two THE FIRST DOT images have been visually reviewed and catalogued:
+- `S4끝.webp` — 1344 × 756, WebP
+- `S5.webp` — 1344 × 756, WebP
+
+They are recorded in `MEDIA_ASSET_REGISTER.md`. The binary image files have not yet been copied into this GitHub repository.
+
+## Release blockers
+
+- [ ] Obtain the approved latest website source package (ZIP or complete source files).
+- [ ] Confirm the package is the intended latest version, not the previously generated 2026-12-29 archive.
+- [ ] Compare its HTML/CSS/JS and assets against the six existing project repositories.
+- [ ] Confirm the five portfolio projects and the final project ordering/content.
+- [ ] Ensure BEYOND THE LIGHT is included and the Ilumiel cosmetics advertisement is excluded.
+- [ ] Match THE FIRST DOT scene assets to their intended sequence; do not assume the two newly received images are the complete set.
+- [ ] Copy approved binary media into the website and verify every referenced path.
+- [ ] Test responsive layout, navigation, media loading, and missing-resource errors.
+- [ ] Publish the verified website to GitHub Pages.
+- [ ] Produce a ZIP from the exact same verified release contents.
+
+## Release integrity rule
+
+Do not label the current repository state as the finished portfolio website and do not generate a purported final ZIP from documentation-only contents. The final ZIP and published website must be built from the same approved, tested source snapshot.
