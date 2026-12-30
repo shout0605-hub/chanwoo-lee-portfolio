@@ -101,3 +101,10 @@ No relative media path can be considered live in the personal portfolio until th
 - THE FIRST DOT: `어둠에서 시작된 세계의 설계도.png` is a single composite board containing all eight scene panels and timestamps. It is not eight individual source images. Seven existing 16:9 stills remain unmapped; protagonist reference and individual scene exports remain outstanding.
 - Project 04: `index(1).html` belongs to BEYOND THE LIGHT (Project 03); no independent Project 04 source identified. Do not duplicate it or relabel YELLOW BLOOM.
 - Details: `MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md`.
+
+## F. VERIFIED YELLOW BLOOM SOURCE ARCHIVES
+
+- The four required website image files were located inside `Hwangryongi_Online_Store_Detail_Website.zip` and matched against the four image paths in the newer storefront HTML. Their SHA-256 values and pixel dimensions are recorded in `YELLOW_BLOOM_VERIFIED_SOURCE_BUNDLE_MAP.md`.
+- `Yellow_Bloom_Store_Upgrade.zip` contains the newer HTML/CSS/JS; use these files with the `assets/` directory from the older website archive. Do not overwrite the newer code with the older archive's source.
+- The earlier missing-media status is superseded: source media is now found, but the merged website ZIP has not been generated.
+- Milyang file named `밀양아리랑대축제__최종제출본_2400x3000_300ppi.webp` is actually 1638×2048 WebP with no embedded DPI. Its visual identity does not match the separately named 시안1 files with certainty; do not substitute without confirmation.
