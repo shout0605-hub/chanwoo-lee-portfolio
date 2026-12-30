@@ -143,3 +143,23 @@ The image was opened and visually inspected. Its composition includes a moonlit 
 However, the visible composition does not clearly show the specifically requested sangmo-spinning performer, and the main dancer is positioned left rather than as the dominant central focal point. The image also has no clearly reserved official event-information/footer area. Its filename and embedded visual alone do not prove that it is the user's selected “시안1 최종” or that it satisfies the final correction checklist.
 
 Decision: record this as the strongest newly discovered *submission-labelled candidate*, but do not yet replace the approved final asset or claim the submission requirements are all met. Verify actual pixel dimensions, file format/size constraints, and the user's approval lineage before final designation.
+
+
+## 11. Binary metadata verification of the submission-labelled candidate — 2026-12-30
+
+The Library file `밀양아리랑대축제__최종제출본_2400x3000_300ppi.webp` was materialized as its original bytes and inspected with an image decoder.
+
+Verified binary facts:
+- Actual format: WEBP (not JPG or PNG).
+- Actual pixel dimensions: 1638 × 2048 px (not 2400 × 3000 px as the filename claims).
+- Aspect ratio: approximately 0.8003, effectively the required 4:5 portrait ratio.
+- File size: 632,530 bytes (below 10 MB).
+- Embedded DPI metadata: absent.
+
+Consequences:
+- The long edge is 2048 px, so it clears the 2000 px recommendation by 48 px.
+- The filename's claimed 2400 × 3000 / 300 ppi specifications are not supported by the file's actual binary metadata.
+- WEBP is not one of the contest's stated JPG/PNG submission formats; if this artwork is ultimately approved, export a compliant JPG or PNG from a verified master, rather than merely renaming the extension.
+- DPI metadata is absent; pixel dimensions, rather than the filename, should govern the digital submission check.
+
+This technical verification does not resolve the visual/approval gaps recorded in section 10. The file remains a submission-labelled candidate, not a confirmed approved “시안1 최종”.
