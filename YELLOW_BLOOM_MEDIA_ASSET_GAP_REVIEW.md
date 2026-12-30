@@ -51,3 +51,10 @@ Integration rule:
 - The YELLOW BLOOM source may be retained for source-code reference, but it is not a complete deployable subproject until its exact four image assets (or a verified original `assets/` archive) are available.
 
 No binary asset was copied, renamed, or fabricated during this follow-up.
+
+
+## 2026-12-30 — Additional Source Review
+
+Two relevant Library images were materialized and visually inspected. The standalone-named poster candidate is actually a wide presentation composition with old example dates, an unverified logo treatment, and a visible left-edge artifact; it must not be promoted as the approved poster. The character design candidate is a complete board with turnarounds, expressions, action poses, palette, and parts, but not separately exported character PNG/SVG assets.
+
+The portfolio page now presents the verified concept system and mascot construction in editorial form. It does not embed either consolidated board as if it were a clean standalone poster or editable source. Remaining source gaps: approved standalone poster, clean original character renders/transparent exports, and confirmed editable PSD/AI/SVG package.
