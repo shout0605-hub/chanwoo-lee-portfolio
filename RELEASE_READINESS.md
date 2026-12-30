@@ -124,3 +124,12 @@ The homepage project links and shared stylesheet references were checked. The of
 This is an initial source implementation, not the final media-integrated release. CSS-generated cover compositions remain temporary. Approved original project artwork/video, final Milyang poster source, Yellow Bloom editable package, independent Project 04 source, and the final `나를 짓는중` video/stills are still pending. BEYOND THE LIGHT's original source remains in repository `1202` and is linked from its detail page rather than duplicated here.
 
 No final ZIP has been created and no live deployment is claimed.
+
+
+## 2026-12-30 — Project 03 Media Connected
+
+The BEYOND THE LIGHT detail page now integrates the verified 1202 repository assets: nine gallery images (responsive WebP plus JPG fallback) and two native MP4 players. The main portfolio card also uses the source repository's g7 visual. All changes were re-fetched from the portfolio repository and checked for expected media references and player controls.
+
+Integration method: external raw GitHub asset URLs. This preserves repository 1202 unchanged and avoids pretending binary files were copied into the portfolio repository. The trade-off is that the current ZIP is not yet self-contained for offline viewing; a later packaging pass must include the approved binary assets or explicitly retain network dependencies.
+
+The original event dates/prices are not repeated as confirmed event facts. The source site contains sample/demo ticketing data and must be labelled as a portfolio demo.
