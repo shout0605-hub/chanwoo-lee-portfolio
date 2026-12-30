@@ -1,4 +1,4 @@
-# THE FIRST DOT — Storyboard / Asset Mapping
+# 나를 짓는중 — Storyboard / Asset Mapping
 
 Last checked: 2026-12-30
 Source storyboard: Library file "어둠에서 시작된 세계의 설계도.png"
@@ -39,7 +39,7 @@ The seven located stills are not a complete eight-scene image set. Their filenam
 
 Until the final edited video and full approved still set are available, the project detail page should use this content order:
 
-1. **Hero** — title "THE FIRST DOT", one-line concept "세상은 하나의 점에서 시작된다", and the approved final video when supplied.
+1. **Hero** — title "나를 짓는중", one-line concept "세상은 하나의 점에서 시작된다", and the approved final video when supplied.
 2. **Project overview** — AI cinematic video / approximately 80 seconds / 16:9, explicitly marked as storyboard specification until the final export is verified.
 3. **Story flow** — the eight storyboard beats in timecode order, with concise descriptions.
 4. **Visual development** — show only the located S1–S5 stills with original filenames; label them as selected visual development cuts, not as a complete scene sequence.
@@ -59,3 +59,8 @@ Until the final edited video and full approved still set are available, the proj
 ## 5. Release rule
 
 Do not present the storyboard as proof that the final film is complete, and do not present the seven stills as all eight final scenes. Keep the scene map provisional until the final video and media package are checked.
+
+
+## 6. Official title correction — 2026-12-30
+
+The official project title is **나를 짓는중**. Do not display the former English working title as the portfolio project name. The storyboard timing and asset verification status remain unchanged.
