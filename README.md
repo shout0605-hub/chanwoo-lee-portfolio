@@ -71,6 +71,10 @@ GitHub Pages will be enabled after the final website source, including the root 
 - [ ] GitHub Pages enabled
 - [ ] Final ZIP package prepared
 
+## Media File Manifest
+
+- [MEDIA_FILE_MANIFEST.md](./MEDIA_FILE_MANIFEST.md) — 프로젝트별 확인된 실제 파일명과 통합 대기 항목.
+
 ## Asset Integration Audit
 
 Cross-project media paths, duplicate source checks, Library asset status, and unresolved integration gates are tracked in [MEDIA_INTEGRATION_AUDIT.md](./MEDIA_INTEGRATION_AUDIT.md). The audit confirms BEYOND THE LIGHT source/media paths in `1202`, while the portfolio repository still awaits the approved portfolio source and project media import.
