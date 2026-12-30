@@ -1,7 +1,7 @@
 # Media Asset Register
 
 Last checked: 2026-12-30
-Project: THE FIRST DOT
+Project: 나를 짓는중
 
 ## Located source assets in Library
 
@@ -30,12 +30,12 @@ Project: THE FIRST DOT
 - [x] Visually inspect S4 ending and S5 images.
 - [x] Inspect S1, S2, S2(1), S3, and S4 opening images.
 - [x] Confirm S2 and S2(1) are visually duplicate images; byte-level identity remains unverified.
-- [ ] Confirm intended storyboard order against the approved THE FIRST DOT storyboard; current S1–S5 grouping follows filenames.
+- [ ] Confirm intended storyboard order against the approved 나를 짓는중 storyboard; current S1–S5 grouping follows filenames.
 - [ ] Copy approved binary media into the portfolio repository.
-- [ ] Reference the approved assets from the THE FIRST DOT project detail page.
+- [ ] Reference the approved assets from the 나를 짓는중 project detail page.
 - [ ] Check desktop and mobile layouts and image loading.
 - [ ] Include approved assets in the final distributable ZIP.
 
 ## Notes
 
-Do not treat the seven located files as the complete THE FIRST DOT production package. The approved current website source and any remaining scene assets still need to be reconciled before final packaging.
+Do not treat the seven located files as the complete 나를 짓는중 production package. The approved current website source and any remaining scene assets still need to be reconciled before final packaging.
