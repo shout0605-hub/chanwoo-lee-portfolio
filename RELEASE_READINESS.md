@@ -54,3 +54,10 @@ Portfolio placement is recorded as a supporting interactive product-detail proto
 Do not label the current repository state as the finished portfolio website and do not generate a purported final ZIP from documentation-only contents. The final ZIP and published website must be built from the same approved, tested source snapshot.
 
 - [ ] YELLOW BLOOM original four image assets (`hero.png`, `details.png`, `lifestyle.png`, `package.png`) and browser-level integration test.
+
+## Additional visual asset verification — 2026-12-30
+
+- Milyang candidate `달빛 아래 밀양아리랑 대축제.png` inspected; not accepted as final because the requested official footer/info area is missing and final 시안1 identity is unconfirmed.
+- THE FIRST DOT composite 8-scene storyboard board found and inspected; individual scene images/protagonist reference and mapping are still not confirmed.
+- Project 04 remains blocked: `index(1).html` is BEYOND THE LIGHT / Project 03, not an independent promotion-site source.
+- See `MILEYANG_FIRST_DOT_PROJECT04_ASSET_CHECK.md`.
