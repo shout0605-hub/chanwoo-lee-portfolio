@@ -81,3 +81,10 @@ Library 및 대화 파일에서 인터랙티브 프로모션 웹사이트의 독
 - 기존에 사용자가 첨부한 전시 공간 이미지가 Project 04의 대표 자산인지 여부도 실제 원본 파일과 연결되기 전까지 미확정으로 유지한다.
 
 **판정:** Project 04는 독립 소스·미디어 연결 전까지 포트폴리오 상세페이지의 구조 기획만 유지한다. BEYOND THE LIGHT 소스나 YELLOW BLOOM 제품 상세 소스를 대신 넣지 않는다.
+
+
+## 10. False-positive visual search result — 2026-12-30
+
+The Library result `AI와 함께하는 웹사이트 제작 여정.png` was opened and visually inspected. It is a nine-panel illustrated process overview for planning, coding, testing, GitHub upload and GitHub Pages deployment, and its example website is visibly an SK hynix landing page. It is not the original media-art exhibition imagery or an independent Project 04 website source. Do not assign this process infographic to Project 04 or use it as a substitute for the missing project screenshots/source assets.
+
+This additional inspection does not change the Project 04 status: its independent source bundle and confirmed original media remain unidentified.
