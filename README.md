@@ -74,6 +74,7 @@ GitHub Pages will be enabled after the final website source, including the root 
 ## YELLOW BLOOM Interactive Audit
 
 - [YELLOW_BLOOM_INTERACTIVE_AUDIT.md](./YELLOW_BLOOM_INTERACTIVE_AUDIT.md) — 황룡이 제품 상세페이지의 장바구니 시연 소스와 통합 주의사항.
+- [YELLOW_BLOOM_SOURCE_VERIFICATION.md](./YELLOW_BLOOM_SOURCE_VERIFICATION.md) — HTML/CSS/JS 후보의 SHA-256 비교, 소스 호환성 및 이미지 자산 누락 검수.
 
 ## Media File Manifest
 
