@@ -130,3 +130,16 @@ A recursive Library image inventory surfaced five additional high-resolution pos
 The comparison confirms that these files represent different stages/branches of the design rather than one fully reconciled export. None simultaneously demonstrates all agreed requirements in a single confirmed approved file: the user's selected 시안1 composition, accurate `嶺南樓`, prominent central dancer and sangmo/percussion performers, restrained ornament, and a completed official information area. Therefore none is promoted to the approved final.
 
 Next source-level verification should identify the exact user-approved 시안1 image or its original export lineage. Do not combine these separate variants or silently select one based on filename.
+
+
+## 10. Newly discovered file labelled as submission export — 2026-12-30
+
+The recursive Library image inventory surfaced an additional file not included in the earlier candidate comparison:
+
+- `밀양아리랑대축제__최종제출본_2400x3000_300ppi.webp` (Library file ID: `file_00000000d6248211be07e36dceda6476`, 632,530 bytes).
+
+The image was opened and visually inspected. Its composition includes a moonlit Yeongnamnu pavilion with the sign visibly reading `嶺南樓`, a traditional dance figure at left, several percussion performers, and a navy/gold traditional-textile ribbon treatment. The filename asserts a 2400×3000 / 300 ppi submission export.
+
+However, the visible composition does not clearly show the specifically requested sangmo-spinning performer, and the main dancer is positioned left rather than as the dominant central focal point. The image also has no clearly reserved official event-information/footer area. Its filename and embedded visual alone do not prove that it is the user's selected “시안1 최종” or that it satisfies the final correction checklist.
+
+Decision: record this as the strongest newly discovered *submission-labelled candidate*, but do not yet replace the approved final asset or claim the submission requirements are all met. Verify actual pixel dimensions, file format/size constraints, and the user's approval lineage before final designation.
