@@ -70,3 +70,7 @@ GitHub Pages will be enabled after the final website source, including the root 
 - [ ] Desktop/mobile and asset loading checks
 - [ ] GitHub Pages enabled
 - [ ] Final ZIP package prepared
+
+## Asset Integration Audit
+
+Cross-project media paths, duplicate source checks, Library asset status, and unresolved integration gates are tracked in [MEDIA_INTEGRATION_AUDIT.md](./MEDIA_INTEGRATION_AUDIT.md). The audit confirms BEYOND THE LIGHT source/media paths in `1202`, while the portfolio repository still awaits the approved portfolio source and project media import.
