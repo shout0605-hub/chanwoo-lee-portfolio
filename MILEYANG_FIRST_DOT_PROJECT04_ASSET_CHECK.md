@@ -51,3 +51,19 @@ No independent Project 04 source bundle has been conclusively identified in the 
 - YELLOW BLOOM: its HTML/CSS/JS pairing was statically checked in `YELLOW_BLOOM_SOURCE_VERIFICATION.md`; four individual image assets remain missing.
 
 No project binary assets have been copied into the portfolio repository by this audit. This is a source verification record, not a release ZIP.
+
+
+## 5. Additional candidate comparison — 2026-12-30
+
+Additional Library candidates were opened and visually inspected:
+
+- `달빛 아래 전통 축제의 춤.png` — same broad moonlit navy/gold pavilion-and-dancer direction as the earlier candidate; the Yeongnamnu sign is visibly rendered as `嶺南樓`. It has no official information footer and is not evidenced as the approved “시안1 최종”.
+- `한국 전통춤과 축제의 향연.png` — brighter watercolor-style composition with pavilion, central dancer, ribbon performer and percussion ensemble; includes a printed date/location line, but its design direction differs from the user's final navy/gold correction brief and it is not evidenced as the approved final.
+- `영남루와 아리랑의 밤 축제.png` — vivid purple-blue night scene with pavilion and multiple performers; visually relevant but does not establish final approval and is not a substitute for the approved poster.
+- The earlier `달빛 아래 밀양아리랑 대축제.png` candidate visibly includes a title/date-like heading and the pavilion, central dancer and ribbon performer, but its lower illustration area still does not provide the requested clear official information/footer zone.
+
+Decision: none of these newly inspected files is promoted to the final approved “시안1”. Preserve all as reference candidates only until the exact approved export is identified.
+
+## 6. Project 04 search refinement
+
+A second Library/Conversation search using the exact phrases “인터랙티브 프로모션”, “미디어아트 전시 공간”, “프로젝트 04”, and “interactive media art exhibition website source” returned no independent Project 04 source bundle or clearly matching original image set. The only HTML with a matching media-art exhibition structure remains the BEYOND THE LIGHT source already assigned to Project 03. This reinforces the separation decision; it does not prove that the Project 04 files do not exist elsewhere in the Library.
