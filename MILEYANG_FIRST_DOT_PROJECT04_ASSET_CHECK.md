@@ -104,7 +104,7 @@ This is a storyboard/asset audit update only; no media binaries were copied into
 
 ## 8. Project title correction — 2026-12-30
 
-The user has clarified that the official project title is **“나를 짓는중”**. The previous working label “나를 짓는중” is not the project title and must not appear as the portfolio-facing title. Use “나를 짓는중” in the website, project cards, case-study headings, asset labels and future documentation. Existing filenames or historical references may remain unchanged only where renaming would break file identity or traceability.
+The user has clarified that the official project title is **“나를 짓는중”**. The former English working title is not the project title and must not appear as the portfolio-facing title. Use “나를 짓는중” in the website, project cards, case-study headings, asset labels and future documentation. Existing filenames or historical references may remain unchanged only where renaming would break file identity or traceability.
 
 
 ## 8. Official project title correction — 2026-12-30
@@ -113,3 +113,20 @@ The user corrected the official Korean project title: **나를 짓는중**.
 All portfolio-facing titles, project cards, detail-page headings, storyboard references, and asset labels must use **나를 짓는중**. The former English working title is not the project title and must not be presented as the official name.
 
 The existing eight-scene storyboard content, timings, and asset verification decisions remain unchanged. This is a naming correction only.
+
+
+## 9. Newly located Milyang poster exports — 2026-12-30
+
+A recursive Library image inventory surfaced five additional high-resolution poster-stage files. All five were opened and visually compared; filenames alone are not treated as proof of final approval.
+
+| File | Visual inspection | Decision |
+|---|---|---|
+| `miryang_arirang_final_poster_4x5_2000px.png` | 4:5-style base artwork with Yeongnamnu, central dancer and performers; no festival title or official footer is visible in the opened image. | Despite “final” in the filename, not a submission-ready final poster. |
+| `miryang_arirang_poster1_footer_space_2000x2500.png` | Similar pavilion/dancer/performance composition with a reserved dark footer strip, but no finished event information in that strip. | Layout-stage candidate only. |
+| `miryang_arirang_poster1_refined_2000x2500.png` | Refined navy/gold composition with festival title and subtitle; no distinct official information/footer area is visible. | Stronger title-bearing candidate, but not confirmed as the approved final. |
+| `miryang_poster_hanja_corrected_4x5_2000px.png` | Pavilion/sign and traditional landscape with a decorative textile ribbon; the central dancer and performance group are absent. | Hanja/layout correction study, not the required final performance poster. |
+| `miryang_poster_revised_text_space_4x5_2000px.png` | Pavilion/landscape with a large open text area and decorative ribbon; the central dancer and performance group are absent. | Text-space study, not the required final performance poster. |
+
+The comparison confirms that these files represent different stages/branches of the design rather than one fully reconciled export. None simultaneously demonstrates all agreed requirements in a single confirmed approved file: the user's selected 시안1 composition, accurate `嶺南樓`, prominent central dancer and sangmo/percussion performers, restrained ornament, and a completed official information area. Therefore none is promoted to the approved final.
+
+Next source-level verification should identify the exact user-approved 시안1 image or its original export lineage. Do not combine these separate variants or silently select one based on filename.
