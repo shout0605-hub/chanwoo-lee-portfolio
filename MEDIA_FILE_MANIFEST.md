@@ -108,3 +108,39 @@ No relative media path can be considered live in the personal portfolio until th
 - `Yellow_Bloom_Store_Upgrade.zip` contains the newer HTML/CSS/JS; use these files with the `assets/` directory from the older website archive. Do not overwrite the newer code with the older archive's source.
 - The earlier missing-media status is superseded: source media is now found, but the merged website ZIP has not been generated.
 - Milyang file named `밀양아리랑대축제__최종제출본_2400x3000_300ppi.webp` is actually 1638×2048 WebP with no embedded DPI. Its visual identity does not match the separately named 시안1 files with certainty; do not substitute without confirmation.
+
+
+## H. Additional cross-project Library discovery — 2026-12-30
+
+A further cross-project search surfaced additional presentation assets. These are Library discoveries, not yet copied into the personal portfolio repository.
+
+### Portfolio identity / profile
+- `2027 포트폴리오 커버.png` — portfolio cover composition with the selected Korean introduction copy. Treat as a visual reference/candidate; do not assume it is the approved final cover export.
+- `미니멀 흑백 포트폴리오 프로필.png` — profile layout reference with Education, Certification, AI Tools and Skills sections.
+- `김리 포트폴리오 프로필 디자인.png` — another profile layout candidate. It includes placeholder education/certification content and sample contact/website text; do not publish those sample fields as verified user details.
+- `미니멀 포트폴리오 프로필 페이지.png` — light-background profile layout candidate. Earlier design preference is to avoid solid colored circular backgrounds; use only as a structural reference, not as a final styling mandate.
+
+### Project 01 — Jangseong / Hwangryongi
+Additional named Library assets:
+- `장성 황룡강 노란꽃축제.png` — vertical festival-poster candidate with mascot, river, date/location and footer. Its visual description includes 2026 event details; do not publish those dates as current/future event information.
+- `2026 장성 황룡강 노란꽃축제.png` — another vertical poster candidate, also containing 2026 date copy.
+- `장성 황룡강 노란꽃축제 캠페인 보드.png`
+- `장성 황룡강 노란꽃축제 캠페인 포트폴리오.png`
+- `장성 황룡강 노란꽃축제 브랜딩 보드.png`
+- `장성 황룡강 노란꽃축제 브랜딩 포트폴리오.png`
+- `장성 황룡강 노란꽃축제 캐릭터 보드.png`
+- `황룡이 노란꽃축제 굿즈 보드.png`
+- `황룡이 노란꽃 플러시 키링 상세페이지.png`
+
+The boards provide separate presentation roles: campaign intent/application, brand system, character turnarounds/expressions, and product-detail storytelling. They are consolidated boards; do not treat embedded mockups or crops as independent original source files. Several board descriptions include watermark indicators. Confirm exact binary appearance and approval before public integration.
+
+The poster candidates contain 2026 event dates and/or logo-like artwork. Treat dates and logo as historical/concept content requiring replacement/verification, not current official information. No one of these candidates is newly declared the final approved festival poster.
+
+### Project 05 — 나를 짓는중
+- `어둠 속 캐릭터 스타일 보드.png` — newly surfaced cinematic character turnaround/detail board. It depicts a dark-clad male figure in front/back/side views and clothing/hand/boot details. This is a useful candidate for the protagonist reference direction, but it has not been explicitly approved as the canonical protagonist reference.
+- Preserve the distinction between this style board, the separate golden cosmic traveler concept image, the composite storyboard, and the S-series transformation stills.
+
+### Exclusions / unresolved projects
+- No independently verified original Project 04 asset bundle was identified in this cross-project search.
+- The additional presentation boards do not establish that the final website source ZIP has been received.
+- Do not promote any new candidate to an approved final without direct confirmation or traceable source lineage.
